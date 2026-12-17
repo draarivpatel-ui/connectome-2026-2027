@@ -1,0 +1,5602 @@
+{
+  "age_bin_counts": [
+    {
+      "age_bin": "20-25",
+      "n": 77,
+      "older": 0.0
+    },
+    {
+      "age_bin": "25-30",
+      "n": 60,
+      "older": 0.0
+    },
+    {
+      "age_bin": "30-35",
+      "n": 13,
+      "older": 0.0
+    },
+    {
+      "age_bin": "35-40",
+      "n": 1,
+      "older": 0.0
+    },
+    {
+      "age_bin": "55-60",
+      "n": 3,
+      "older": 1.0
+    },
+    {
+      "age_bin": "60-65",
+      "n": 16,
+      "older": 1.0
+    },
+    {
+      "age_bin": "65-70",
+      "n": 21,
+      "older": 1.0
+    },
+    {
+      "age_bin": "70-75",
+      "n": 14,
+      "older": 1.0
+    },
+    {
+      "age_bin": "75-80",
+      "n": 3,
+      "older": 1.0
+    }
+  ],
+  "associations": [
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0005829966709165476,
+      "beta_standardized": -0.0777958448881692,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0017878719624451768,
+        0.0005603458366600527
+      ],
+      "ci95_standardized": [
+        -0.23857599332707233,
+        0.07477328768276426
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.3419395014272576,
+      "hc3_standard_error": 0.08166534660447647,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_global",
+      "outcome_reference_sd": 0.10329537372202256,
+      "p_permutation": 0.33773245350929815,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 2567340666,
+      "t_statistic": -0.9949759554117992,
+      "test_id": "main__pulse_pressure__seg_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.00027566063662973575,
+      "beta_standardized": -0.027987545994609734,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0019122111865015577,
+        0.0012191766805954621
+      ],
+      "ci95_standardized": [
+        -0.19414487025764401,
+        0.12378177690111442
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.7455663561605943,
+      "hc3_standard_error": 0.0861309102863134,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Default",
+      "outcome_reference_sd": 0.13576290825666185,
+      "p_permutation": 0.7154569086182764,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 2794304442,
+      "t_statistic": -0.3645310298574108,
+      "test_id": "main__pulse_pressure__seg_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0015048815261558943,
+      "beta_standardized": -0.16164400661610348,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0028880153805947483,
+        -3.721774674143931e-05
+      ],
+      "ci95_standardized": [
+        -0.3102107170394662,
+        -0.003997673966984738
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.041664938982870235,
+      "hc3_standard_error": 0.07884650382347853,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Cont",
+      "outcome_reference_sd": 0.12832577696091513,
+      "p_permutation": 0.05538892221555689,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 2821749281,
+      "t_statistic": -2.0493955374301236,
+      "test_id": "main__pulse_pressure__seg_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0009369343428168476,
+      "beta_standardized": -0.12929091300212733,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0021141650650084256,
+        0.00022275937859909435
+      ],
+      "ci95_standardized": [
+        -0.2917411807857857,
+        0.030739361471450986
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.1237648778104602,
+      "hc3_standard_error": 0.0836453304450938,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SalVentAttn",
+      "outcome_reference_sd": 0.09988777836728091,
+      "p_permutation": 0.08258348330333934,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 1622245844,
+      "t_statistic": -1.673581810312084,
+      "test_id": "main__pulse_pressure__seg_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0010906337209404496,
+      "beta_standardized": -0.128525451806163,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.002426169944714304,
+        0.0002606988195657211
+      ],
+      "ci95_standardized": [
+        -0.285911376400552,
+        0.03072198569206644
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.12583403905477059,
+      "hc3_standard_error": 0.08361037869887246,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SomMot",
+      "outcome_reference_sd": 0.1169663614760932,
+      "p_permutation": 0.1225754849030194,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 3056921764,
+      "t_statistic": -1.5854801961065446,
+      "test_id": "main__pulse_pressure__seg_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0003664670147411392,
+      "beta_standardized": -0.06658869317327526,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0013708314206860254,
+        0.0006321788239432406
+      ],
+      "ci95_standardized": [
+        -0.24908619109642222,
+        0.11486971554024779
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "systolic",
+      "hc3_p": 0.5070228604543638,
+      "hc3_standard_error": 0.10018114900174308,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_global",
+      "outcome_reference_sd": 0.10329537372202256,
+      "p_permutation": 0.45290941811637675,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 18.76923070921725,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 3232081987,
+      "t_statistic": -0.7579402609912731,
+      "test_id": "main__systolic__seg_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 2.8374184744643825e-05,
+      "beta_standardized": 0.003922732847261615,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0014321814949949975,
+        0.0013822777800886787
+      ],
+      "ci95_standardized": [
+        -0.19799918285643928,
+        0.1910999910937456
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "systolic",
+      "hc3_p": 0.9705947625568591,
+      "hc3_standard_error": 0.10628192688490673,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Default",
+      "outcome_reference_sd": 0.13576290825666185,
+      "p_permutation": 0.967006598680264,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 18.76923070921725,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 2739778913,
+      "t_statistic": 0.045503587928444826,
+      "test_id": "main__systolic__seg_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0008613956773400036,
+      "beta_standardized": -0.12598976279599136,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.002132555092448204,
+        0.0003430843318567394
+      ],
+      "ci95_standardized": [
+        -0.31191253603294,
+        0.050180323313359615
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "systolic",
+      "hc3_p": 0.1802329686651085,
+      "hc3_standard_error": 0.09368930325573838,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Cont",
+      "outcome_reference_sd": 0.12832577696091513,
+      "p_permutation": 0.20375924815036991,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 18.76923070921725,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 3313434327,
+      "t_statistic": -1.4153734915167637,
+      "test_id": "main__systolic__seg_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0007822483461201839,
+      "beta_standardized": -0.1469869479552129,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0017008422702904204,
+        0.00014412515187333064
+      ],
+      "ci95_standardized": [
+        -0.31959366293731245,
+        0.02708157364923036
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "systolic",
+      "hc3_p": 0.10996793049478316,
+      "hc3_standard_error": 0.09155171932863872,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SalVentAttn",
+      "outcome_reference_sd": 0.09988777836728091,
+      "p_permutation": 0.08338332333533294,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 18.76923070921725,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 407350379,
+      "t_statistic": -1.6953783744078608,
+      "test_id": "main__systolic__seg_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.000661070505413688,
+      "beta_standardized": -0.10607994191308065,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0017976315179734673,
+        0.0004837128729101478
+      ],
+      "ci95_standardized": [
+        -0.2884603766861688,
+        0.0776199104947322
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "systolic",
+      "hc3_p": 0.27634769591790653,
+      "hc3_standard_error": 0.09718223379312017,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SomMot",
+      "outcome_reference_sd": 0.1169663614760932,
+      "p_permutation": 0.2563487302539492,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 18.76923070921725,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 1326436311,
+      "t_statistic": -1.1624616585169127,
+      "test_id": "main__systolic__seg_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 7.103499749372131e-05,
+      "beta_standardized": 0.007283775685902219,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.001343676786339802,
+        0.0015696681313782403
+      ],
+      "ci95_standardized": [
+        -0.13777772438041044,
+        0.16095039028162075
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "diastolic",
+      "hc3_p": 0.9258649952936775,
+      "hc3_standard_error": 0.07818017703729781,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_global",
+      "outcome_reference_sd": 0.10329537372202256,
+      "p_permutation": 0.9218156368726255,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 10.591685199244962,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 2087686773,
+      "t_statistic": 0.09483035683868407,
+      "test_id": "main__diastolic__seg_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.000516225087842543,
+      "beta_standardized": 0.040273839832924284,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0014252906057005267,
+        0.00249148364225777
+      ],
+      "ci95_standardized": [
+        -0.11119553644565057,
+        0.1943757006735133
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "diastolic",
+      "hc3_p": 0.6138893580968541,
+      "hc3_standard_error": 0.07969878822988814,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Default",
+      "outcome_reference_sd": 0.13576290825666185,
+      "p_permutation": 0.5910817836432714,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 10.591685199244962,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 1657000469,
+      "t_statistic": 0.5355041752773373,
+      "test_id": "main__diastolic__seg_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.00038575055462147106,
+      "beta_standardized": 0.031838875530277824,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0012876332471407912,
+        0.002129019617998449
+      ],
+      "ci95_standardized": [
+        -0.10627799284590117,
+        0.17572389671737176
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "diastolic",
+      "hc3_p": 0.6646041773069815,
+      "hc3_standard_error": 0.07332547453668875,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Cont",
+      "outcome_reference_sd": 0.12832577696091513,
+      "p_permutation": 0.6822635472905418,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 10.591685199244962,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 3333582790,
+      "t_statistic": 0.4078236222174231,
+      "test_id": "main__diastolic__seg_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.00034848407063806607,
+      "beta_standardized": -0.036951803648872315,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0017796580046912907,
+        0.0011236034362363896
+      ],
+      "ci95_standardized": [
+        -0.18870754416719415,
+        0.11914224222353888
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "diastolic",
+      "hc3_p": 0.6558157654590557,
+      "hc3_standard_error": 0.08278301239627532,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SalVentAttn",
+      "outcome_reference_sd": 0.09988777836728091,
+      "p_permutation": 0.6310737852429514,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 10.591685199244962,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 799825385,
+      "t_statistic": -0.4849964098841311,
+      "test_id": "main__diastolic__seg_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.00019150989903769742,
+      "beta_standardized": 0.01734184544640268,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0013317975910055809,
+        0.0017830966785030013
+      ],
+      "ci95_standardized": [
+        -0.12059861190028581,
+        0.16146521495740643
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "diastolic",
+      "hc3_p": 0.8162800025106032,
+      "hc3_standard_error": 0.07454367421249229,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SomMot",
+      "outcome_reference_sd": 0.1169663614760932,
+      "p_permutation": 0.8264347130573885,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 10.591685199244962,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 3837870256,
+      "t_statistic": 0.21696763587140985,
+      "test_id": "main__diastolic__seg_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -4.010179691388749e-05,
+      "beta_standardized": -0.004225855159798722,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.001281664723746318,
+        0.0012085537313745323
+      ],
+      "ci95_standardized": [
+        -0.1350595210884364,
+        0.12735521634080246
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "resting_pulse",
+      "hc3_p": 0.9520142043105603,
+      "hc3_standard_error": 0.07013370424522103,
+      "hrv_provisional": false,
+      "n": 203,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_global",
+      "outcome_reference_sd": 0.10305195135295299,
+      "p_permutation": 0.9478104379124175,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        102,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 10.859429099582146,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 197,
+      "seed": 2476912588,
+      "t_statistic": -0.06218998767671984,
+      "test_id": "main__resting_pulse__seg_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.0007548114984665858,
+      "beta_standardized": 0.06037432388167752,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.00091904223862519,
+        0.0023540705601023566
+      ],
+      "ci95_standardized": [
+        -0.07351047763371543,
+        0.1882925985158841
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "resting_pulse",
+      "hc3_p": 0.38765969121671184,
+      "hc3_standard_error": 0.06973339491058139,
+      "hrv_provisional": false,
+      "n": 203,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Default",
+      "outcome_reference_sd": 0.13576668729593555,
+      "p_permutation": 0.370125974805039,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        102,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 10.859429099582146,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 197,
+      "seed": 3014677252,
+      "t_statistic": 0.9079002573902829,
+      "test_id": "main__resting_pulse__seg_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.000448727391493778,
+      "beta_standardized": -0.0385528631402052,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0020886109257214807,
+        0.0011463230561107151
+      ],
+      "ci95_standardized": [
+        -0.17944509895958524,
+        0.09848749315164318
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "resting_pulse",
+      "hc3_p": 0.6014173375504588,
+      "hc3_standard_error": 0.07368550219862108,
+      "hrv_provisional": false,
+      "n": 203,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Cont",
+      "outcome_reference_sd": 0.12639588596171863,
+      "p_permutation": 0.5774845030993802,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        102,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 10.859429099582146,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 197,
+      "seed": 1394438552,
+      "t_statistic": -0.5601350554674667,
+      "test_id": "main__resting_pulse__seg_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.00012678196999640616,
+      "beta_standardized": 0.01398051363785149,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0011071298198667612,
+        0.001418594445464282
+      ],
+      "ci95_standardized": [
+        -0.12208552640377869,
+        0.1564313836735299
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "resting_pulse",
+      "hc3_p": 0.8480285644511032,
+      "hc3_standard_error": 0.07285815232556722,
+      "hrv_provisional": false,
+      "n": 203,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SalVentAttn",
+      "outcome_reference_sd": 0.09847848583715593,
+      "p_permutation": 0.8268346330733853,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        102,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 10.859429099582146,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 197,
+      "seed": 1329428635,
+      "t_statistic": 0.20793154025774666,
+      "test_id": "main__resting_pulse__seg_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0011672057472776603,
+      "beta_standardized": -0.10850792469585903,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0025726741888345956,
+        0.00022332842652618561
+      ],
+      "ci95_standardized": [
+        -0.23916566363739616,
+        0.020761467414350726
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "resting_pulse",
+      "hc3_p": 0.1214423650647386,
+      "hc3_standard_error": 0.06975952651893476,
+      "hrv_provisional": false,
+      "n": 203,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SomMot",
+      "outcome_reference_sd": 0.11681347784241854,
+      "p_permutation": 0.1311737652469506,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        102,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 10.859429099582146,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 197,
+      "seed": 949474041,
+      "t_statistic": -1.544478939020777,
+      "test_id": "main__resting_pulse__seg_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0865807594244552,
+      "beta_standardized": -0.3795214482407839,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.21955658809588555,
+        0.1359861675481727
+      ],
+      "ci95_standardized": [
+        -0.9624128367418746,
+        0.5960870243189269
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.4969168693669085,
+      "hc3_standard_error": 0.5401828643835713,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_global",
+      "outcome_reference_sd": 0.10288986232605864,
+      "p_permutation": 0.3333333333333333,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 505410479,
+      "t_statistic": -1.1544799785373143,
+      "test_id": "main__log_rmssd__seg_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.10099058683244157,
+      "beta_standardized": -0.3557117400132209,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.26432630281213315,
+        0.17784681367504004
+      ],
+      "ci95_standardized": [
+        -0.9310171576739642,
+        0.6264167932117971
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.5172309615845818,
+      "hc3_standard_error": 0.5316303889791487,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Default",
+      "outcome_reference_sd": 0.12804723846612073,
+      "p_permutation": 0.29314137172565485,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 3861500246,
+      "t_statistic": -1.3079868530498102,
+      "test_id": "main__log_rmssd__seg_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.10287765710432813,
+      "beta_standardized": -0.3706678621663472,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.22689676227735897,
+        0.19617607807121876
+      ],
+      "ci95_standardized": [
+        -0.817508292597735,
+        0.7068217678508725
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.4575676476361459,
+      "hc3_standard_error": 0.481441726714372,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Cont",
+      "outcome_reference_sd": 0.12517674430566963,
+      "p_permutation": 0.49350129974005197,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 299790245,
+      "t_statistic": -0.979034102576819,
+      "test_id": "main__log_rmssd__seg_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.05967480634410866,
+      "beta_standardized": -0.23008514284904327,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.19209795329604362,
+        0.14813509854726234
+      ],
+      "ci95_standardized": [
+        -0.7406623956223786,
+        0.5711570325618465
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.5686320373013728,
+      "hc3_standard_error": 0.39153197887733654,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SalVentAttn",
+      "outcome_reference_sd": 0.11697416724541873,
+      "p_permutation": 0.4117176564687063,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 472899236,
+      "t_statistic": -0.8641170834252166,
+      "test_id": "main__log_rmssd__seg_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.11644185670832313,
+      "beta_standardized": -0.47274792054682585,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.28005239604477467,
+        0.10062292300538409
+      ],
+      "ci95_standardized": [
+        -1.1369982548969433,
+        0.40852386723182926
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.2930730565103697,
+      "hc3_standard_error": 0.42813434817063006,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SomMot",
+      "outcome_reference_sd": 0.11108796587246995,
+      "p_permutation": 0.24235152969406118,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 3922383783,
+      "t_statistic": -1.251281842625688,
+      "test_id": "main__log_rmssd__seg_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 6.377898083532905e-05,
+      "beta_standardized": 0.007099584803418672,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0013942091298254453,
+        0.0016232317223621665
+      ],
+      "ci95_standardized": [
+        -0.15519699156768804,
+        0.1806907403908518
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.935633114968321,
+      "hc3_standard_error": 0.08779898173582644,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "within_global",
+      "outcome_reference_sd": 0.12382713426376984,
+      "p_permutation": 0.9310137972405519,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 1680839299,
+      "t_statistic": 0.08860202304863674,
+      "test_id": "connectivity_components__pulse_pressure__within_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.0002012449515622873,
+      "beta_standardized": 0.021071233575699358,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0016137826286082514,
+        0.0019513797297259464
+      ],
+      "ci95_standardized": [
+        -0.16897015524529,
+        0.20431805995994926
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.8351982381330334,
+      "hc3_standard_error": 0.10115216995959014,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "within_Default",
+      "outcome_reference_sd": 0.13164556456422935,
+      "p_permutation": 0.7838432313537292,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 389072324,
+      "t_statistic": 0.2584263595871449,
+      "test_id": "connectivity_components__pulse_pressure__within_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0005825256352657848,
+      "beta_standardized": -0.05908879050304126,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.002132364028815763,
+        0.00115903395336695
+      ],
+      "ci95_standardized": [
+        -0.21629745327418434,
+        0.11756721131279281
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.5068285879776704,
+      "hc3_standard_error": 0.08885703242308125,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "within_Cont",
+      "outcome_reference_sd": 0.13588801037840328,
+      "p_permutation": 0.4443111377724455,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 2187705010,
+      "t_statistic": -0.7531071056457767,
+      "test_id": "connectivity_components__pulse_pressure__within_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0006080271742106475,
+      "beta_standardized": -0.048857831591131176,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.002579779321051329,
+        0.001503507050492793
+      ],
+      "ci95_standardized": [
+        -0.20729735274387903,
+        0.12081383429025183
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.5797399493734277,
+      "hc3_standard_error": 0.08808373322827144,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "within_SalVentAttn",
+      "outcome_reference_sd": 0.17153786457223097,
+      "p_permutation": 0.5330933813237353,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 1986426517,
+      "t_statistic": -0.610862335918676,
+      "test_id": "connectivity_components__pulse_pressure__within_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0014710006752941137,
+      "beta_standardized": -0.08759610516383462,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.004132308921234092,
+        0.0012677686447672028
+      ],
+      "ci95_standardized": [
+        -0.24607341989255038,
+        0.07549391199853543
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.3205203352195942,
+      "hc3_standard_error": 0.08795894719088859,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "within_SomMot",
+      "outcome_reference_sd": 0.23147243163913717,
+      "p_permutation": 0.2673465306938612,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 3142848576,
+      "t_statistic": -1.1039169270612257,
+      "test_id": "connectivity_components__pulse_pressure__within_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.0004912483330425801,
+      "beta_standardized": 0.0515886449112641,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.00103485929663765,
+        0.002111792404381845
+      ],
+      "ci95_standardized": [
+        -0.10867617291788917,
+        0.22177074434269206
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.5468516921141849,
+      "hc3_standard_error": 0.08547993321024906,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "between_global",
+      "outcome_reference_sd": 0.13125569851581637,
+      "p_permutation": 0.5212957408518296,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 2184111892,
+      "t_statistic": 0.6582018041295881,
+      "test_id": "connectivity_components__pulse_pressure__between_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.00028536319340322433,
+      "beta_standardized": 0.030858898706300666,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0011581207043882679,
+        0.0018739855497693111
+      ],
+      "ci95_standardized": [
+        -0.1252380486781563,
+        0.20265097810175026
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.7225283008629121,
+      "hc3_standard_error": 0.08678356002776383,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "between_Default",
+      "outcome_reference_sd": 0.1274643488417479,
+      "p_permutation": 0.6934613077384523,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 3066069979,
+      "t_statistic": 0.39453850561890946,
+      "test_id": "connectivity_components__pulse_pressure__between_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.0005450832349269884,
+      "beta_standardized": 0.05828310160045451,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0009136241626025173,
+        0.00206516738611407
+      ],
+      "ci95_standardized": [
+        -0.09768939215443886,
+        0.2208183133773207
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.49265631532058485,
+      "hc3_standard_error": 0.08479271068492507,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "between_Cont",
+      "outcome_reference_sd": 0.12891141268678682,
+      "p_permutation": 0.4907018596280744,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 73809762,
+      "t_statistic": 0.7537455288597792,
+      "test_id": "connectivity_components__pulse_pressure__between_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.00042813783822073114,
+      "beta_standardized": 0.040708531520813725,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0012517785894221884,
+        0.0023012676161505287
+      ],
+      "ci95_standardized": [
+        -0.1190225754779023,
+        0.2188108990301233
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.6427464986145521,
+      "hc3_standard_error": 0.08762605036411263,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "between_SalVentAttn",
+      "outcome_reference_sd": 0.14496707415156265,
+      "p_permutation": 0.6034793041391722,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 3028277162,
+      "t_statistic": 0.5228534874627954,
+      "test_id": "connectivity_components__pulse_pressure__between_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.0005127604779419973,
+      "beta_standardized": 0.047261064720855596,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.001198737759547918,
+        0.0023740795609197606
+      ],
+      "ci95_standardized": [
+        -0.11048749908477963,
+        0.2188185958313685
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.5841359943610527,
+      "hc3_standard_error": 0.08620377837627168,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "between_SomMot",
+      "outcome_reference_sd": 0.14954856167640568,
+      "p_permutation": 0.5522895420915817,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 1905481565,
+      "t_statistic": 0.5997688367813045,
+      "test_id": "connectivity_components__pulse_pressure__between_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.06163491890398376,
+      "beta_standardized": 0.27538273728578494,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.19249038840198604,
+        0.2421833982328574
+      ],
+      "ci95_standardized": [
+        -0.8600405582089056,
+        1.0820672488339544
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.6503332163383359,
+      "hc3_standard_error": 0.5909978375898706,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "within_global",
+      "outcome_reference_sd": 0.10094333205103373,
+      "p_permutation": 0.5382923415316937,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 1430183728,
+      "t_statistic": 0.6831925358163691,
+      "test_id": "connectivity_components__log_rmssd__within_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.050563937623553386,
+      "beta_standardized": 0.2145088325902719,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.21079607189287003,
+        0.2482836041682073
+      ],
+      "ci95_standardized": [
+        -0.8942661790503352,
+        1.0533006048290534
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.6907923230490953,
+      "hc3_standard_error": 0.525196673562062,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "within_Default",
+      "outcome_reference_sd": 0.10631222986969575,
+      "p_permutation": 0.6212757448510298,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 1315491988,
+      "t_statistic": 0.5495769755249234,
+      "test_id": "connectivity_components__log_rmssd__within_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.08595480519169063,
+      "beta_standardized": 0.366060949103369,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.11934874051894878,
+        0.31076801476887495
+      ],
+      "ci95_standardized": [
+        -0.5082777295722563,
+        1.3234866181543217
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.5721605485044647,
+      "hc3_standard_error": 0.6287363343599006,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "within_Cont",
+      "outcome_reference_sd": 0.10590202849854506,
+      "p_permutation": 0.3805238952209558,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 798517090,
+      "t_statistic": 0.9511425195630756,
+      "test_id": "connectivity_components__log_rmssd__within_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.09975321409052575,
+      "beta_standardized": 0.27353263803933986,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.3062424727836116,
+        0.4617368004699104
+      ],
+      "ci95_standardized": [
+        -0.8397454881421007,
+        1.2661254703809537
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.6552353216170634,
+      "hc3_standard_error": 0.596051459896052,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "within_SalVentAttn",
+      "outcome_reference_sd": 0.164477033190467,
+      "p_permutation": 0.5708858228354329,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 2633902456,
+      "t_statistic": 0.6047713257950081,
+      "test_id": "connectivity_components__log_rmssd__within_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.06406890794536148,
+      "beta_standardized": 0.11284165183002882,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.6695401175351864,
+        0.5837561625093155
+      ],
+      "ci95_standardized": [
+        -1.1792305386814692,
+        1.0281431626661428
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.8589826655920451,
+      "hc3_standard_error": 0.6204067853044879,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "within_SomMot",
+      "outcome_reference_sd": 0.25607395344315687,
+      "p_permutation": 0.8172365526894622,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 2116587182,
+      "t_statistic": 0.2553942656428164,
+      "test_id": "connectivity_components__log_rmssd__within_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.11001566353521958,
+      "beta_standardized": 0.41716967836945357,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.1820898368468491,
+        0.3037405714996537
+      ],
+      "ci95_standardized": [
+        -0.6904685772079019,
+        1.1517574175217344
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.5292283606560215,
+      "hc3_standard_error": 0.6421095779059998,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "between_global",
+      "outcome_reference_sd": 0.11894037619277131,
+      "p_permutation": 0.3583283343331334,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 3276896343,
+      "t_statistic": 1.173614814524222,
+      "test_id": "connectivity_components__log_rmssd__between_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.10550074508142955,
+      "beta_standardized": 0.3993198277559106,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.17437021138123807,
+        0.2861241630749426
+      ],
+      "ci95_standardized": [
+        -0.6599904362834118,
+        1.0829786218827524
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.5189402075766456,
+      "hc3_standard_error": 0.5992961928794772,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "between_Default",
+      "outcome_reference_sd": 0.11915771639530004,
+      "p_permutation": 0.3707258548290342,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 3092211121,
+      "t_statistic": 1.2003052214292522,
+      "test_id": "connectivity_components__log_rmssd__between_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.13343999192630643,
+      "beta_standardized": 0.5267464518114734,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.07671168279708057,
+        0.3192401815925602
+      ],
+      "ci95_standardized": [
+        -0.30281481692658474,
+        1.2601816779365425
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.42840953819436245,
+      "hc3_standard_error": 0.6406318551749228,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "between_Cont",
+      "outcome_reference_sd": 0.11425413009725847,
+      "p_permutation": 0.22035592881423716,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 355787270,
+      "t_statistic": 1.5209500965838008,
+      "test_id": "connectivity_components__log_rmssd__between_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.11580960420648949,
+      "beta_standardized": 0.3850509771694168,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.2131002063468079,
+        0.3593877270938343
+      ],
+      "ci95_standardized": [
+        -0.7085288241080505,
+        1.1949146743774313
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.5637916018333172,
+      "hc3_standard_error": 0.6469906604255993,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "between_SalVentAttn",
+      "outcome_reference_sd": 0.13564814758208352,
+      "p_permutation": 0.373125374925015,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 3624701834,
+      "t_statistic": 1.0484933360331372,
+      "test_id": "connectivity_components__log_rmssd__between_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.14205211520557215,
+      "beta_standardized": 0.44251218249437557,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.2376058458690044,
+        0.39262115368813855
+      ],
+      "ci95_standardized": [
+        -0.7401754016598479,
+        1.223069740007523
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.5230343299451472,
+      "hc3_standard_error": 0.6708038462180383,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "between_SomMot",
+      "outcome_reference_sd": 0.1447804737337486,
+      "p_permutation": 0.35812837432513495,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 2802076138,
+      "t_statistic": 1.152823164818857,
+      "test_id": "connectivity_components__log_rmssd__between_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0022515241407548322,
+      "beta_standardized": -0.009725181313624221,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.041186071587920425,
+        0.03536390751054957
+      ],
+      "ci95_standardized": [
+        -0.17789816530865618,
+        0.15275004441348394
+      ],
+      "covariates": [
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "older",
+      "hc3_p": 0.9118899240207248,
+      "hc3_standard_error": 0.08777790705930165,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_global",
+      "outcome_reference_sd": 0.10326222233681254,
+      "p_permutation": 0.9074185162967406,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        75,
+        133
+      ],
+      "predictor_reference_sd": 0.4460284555228452,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 203,
+      "seed": 504998393,
+      "t_statistic": -0.11949308621128074,
+      "test_id": "age_stratum__older__seg_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0040552588397399225,
+      "beta_standardized": -0.15084964470433535,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.007188064511606996,
+        -0.0008554482236233869
+      ],
+      "ci95_standardized": [
+        -0.267385392779835,
+        -0.03182141157845766
+      ],
+      "covariates": [
+        "older",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "age_midpoint_within_stratum",
+      "hc3_p": 0.014099586348564314,
+      "hc3_standard_error": 0.06092152612052443,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_global",
+      "outcome_reference_sd": 0.10326222233681254,
+      "p_permutation": 0.026394721055788842,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 3.8412022922530054,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 203,
+      "seed": 847662852,
+      "t_statistic": -2.2751370143308263,
+      "test_id": "within_stratum_age_bins__age_midpoint_within_stratum__seg_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.001508685023386235,
+      "beta_standardized": -0.004928143407525191,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.05280243686759339,
+        0.04633481488535472
+      ],
+      "ci95_standardized": [
+        -0.17247999225593005,
+        0.15135340311368822
+      ],
+      "covariates": [
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "older",
+      "hc3_p": 0.9537092225066572,
+      "hc3_standard_error": 0.08479073872811894,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Default",
+      "outcome_reference_sd": 0.1365456309213482,
+      "p_permutation": 0.9526094781043791,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        75,
+        133
+      ],
+      "predictor_reference_sd": 0.4460284555228452,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 203,
+      "seed": 412831730,
+      "t_statistic": -0.06181614079723742,
+      "test_id": "age_stratum__older__seg_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.006307963264715829,
+      "beta_standardized": -0.17745103075345586,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.010486548050929152,
+        -0.002043925189386024
+      ],
+      "ci95_standardized": [
+        -0.29499993620632664,
+        -0.057498215575902185
+      ],
+      "covariates": [
+        "older",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "age_midpoint_within_stratum",
+      "hc3_p": 0.004693726047737732,
+      "hc3_standard_error": 0.06206806090758163,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Default",
+      "outcome_reference_sd": 0.1365456309213482,
+      "p_permutation": 0.008398320335932814,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 3.8412022922530054,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 203,
+      "seed": 4093378982,
+      "t_statistic": -2.73221751425207,
+      "test_id": "within_stratum_age_bins__age_midpoint_within_stratum__seg_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.005861560611923484,
+      "beta_standardized": 0.020340942388344486,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.04250649239418341,
+        0.05174508978214727
+      ],
+      "ci95_standardized": [
+        -0.1475071521331518,
+        0.17956717669988845
+      ],
+      "covariates": [
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "older",
+      "hc3_p": 0.812834995724081,
+      "hc3_standard_error": 0.08579835499242934,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Cont",
+      "outcome_reference_sd": 0.12853007381741857,
+      "p_permutation": 0.8098380323935213,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        75,
+        133
+      ],
+      "predictor_reference_sd": 0.4460284555228452,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 203,
+      "seed": 914593338,
+      "t_statistic": 0.2458218135424973,
+      "test_id": "age_stratum__older__seg_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.003868556699113177,
+      "beta_standardized": -0.11561425601803724,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.008082515579868199,
+        0.00024295485154858168
+      ],
+      "ci95_standardized": [
+        -0.24155107400516312,
+        0.007260858917797703
+      ],
+      "covariates": [
+        "older",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "age_midpoint_within_stratum",
+      "hc3_p": 0.0725516898177916,
+      "hc3_standard_error": 0.06405112718533508,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Cont",
+      "outcome_reference_sd": 0.12853007381741857,
+      "p_permutation": 0.09618076384723055,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 3.8412022922530054,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 203,
+      "seed": 2196312958,
+      "t_statistic": -1.7150584704358072,
+      "test_id": "within_stratum_age_bins__age_midpoint_within_stratum__seg_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.008158885178084628,
+      "beta_standardized": -0.036404886578342364,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.04289187831711805,
+        0.027860045314567806
+      ],
+      "ci95_standardized": [
+        -0.1913832504299705,
+        0.12431132043243463
+      ],
+      "covariates": [
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "older",
+      "hc3_p": 0.6528330065039682,
+      "hc3_standard_error": 0.08081052782633223,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SalVentAttn",
+      "outcome_reference_sd": 0.09996171659367989,
+      "p_permutation": 0.6492701459708058,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        75,
+        133
+      ],
+      "predictor_reference_sd": 0.4460284555228452,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 203,
+      "seed": 49440819,
+      "t_statistic": -0.45103341081592485,
+      "test_id": "age_stratum__older__seg_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0030636068407633044,
+      "beta_standardized": -0.11772440510536435,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.006224752706250073,
+        -0.0001723819604289725
+      ],
+      "ci95_standardized": [
+        -0.23919691636695672,
+        -0.006624075737257806
+      ],
+      "covariates": [
+        "older",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "age_midpoint_within_stratum",
+      "hc3_p": 0.04906727059955226,
+      "hc3_standard_error": 0.05946015777188345,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SalVentAttn",
+      "outcome_reference_sd": 0.09996171659367989,
+      "p_permutation": 0.0691861627674465,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 3.8412022922530054,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 203,
+      "seed": 1835543884,
+      "t_statistic": -1.7903326400142727,
+      "test_id": "within_stratum_age_bins__age_midpoint_within_stratum__seg_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.03196251852655097,
+      "beta_standardized": 0.12255058704774466,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.010014440852178794,
+        0.07284699631867651
+      ],
+      "ci95_standardized": [
+        -0.03839733731776927,
+        0.2793097219827266
+      ],
+      "covariates": [
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "older",
+      "hc3_p": 0.14316935089666763,
+      "hc3_standard_error": 0.08338019964155656,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SomMot",
+      "outcome_reference_sd": 0.11632904514332328,
+      "p_permutation": 0.13997200559888023,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        75,
+        133
+      ],
+      "predictor_reference_sd": 0.4460284555228452,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 203,
+      "seed": 2037650288,
+      "t_statistic": 1.449789400053763,
+      "test_id": "age_stratum__older__seg_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0024475678947673517,
+      "beta_standardized": -0.08081905422882103,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.006275003069661415,
+        0.0013266620461622896
+      ],
+      "ci95_standardized": [
+        -0.20720153032616462,
+        0.04380657716639165
+      ],
+      "covariates": [
+        "older",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "age_midpoint_within_stratum",
+      "hc3_p": 0.22844091260479504,
+      "hc3_standard_error": 0.06690149287442929,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SomMot",
+      "outcome_reference_sd": 0.11632904514332328,
+      "p_permutation": 0.23335332933413316,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 3.8412022922530054,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 203,
+      "seed": 3495104664,
+      "t_statistic": -1.1736037307282987,
+      "test_id": "within_stratum_age_bins__age_midpoint_within_stratum__seg_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.027028290416846335,
+      "beta_standardized": 0.007428560476278921,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.31920548797250375,
+        0.39513746770971614
+      ],
+      "ci95_standardized": [
+        -0.08773167800083688,
+        0.10860111868177222
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm",
+        "log_trail_a"
+      ],
+      "exposure": "seg_global",
+      "hc3_p": 0.8873365136026807,
+      "hc3_standard_error": 0.052366897538498804,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "executive_score",
+      "outcome_reference_sd": 0.3765845426185983,
+      "p_permutation": 0.8898220355928814,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.10350196058018028,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 200,
+      "seed": 2911193293,
+      "t_statistic": 0.15019450093808773,
+      "test_id": "brain_cognition__seg_global__executive_score"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.005433861738445593,
+      "beta_standardized": -0.001963975569436051,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.27551684418182215,
+        0.2708263586654409
+      ],
+      "ci95_standardized": [
+        -0.09958080955810389,
+        0.09788551449790944
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm",
+        "log_trail_a"
+      ],
+      "exposure": "seg_Default",
+      "hc3_p": 0.9697789984037077,
+      "hc3_standard_error": 0.051774958684844795,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "executive_score",
+      "outcome_reference_sd": 0.3765845426185983,
+      "p_permutation": 0.9708058388322336,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.1361099853346189,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 200,
+      "seed": 3022191344,
+      "t_statistic": -0.03898232079884294,
+      "test_id": "brain_cognition__seg_Default__executive_score"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.0791664273298187,
+      "beta_standardized": 0.027079639324780486,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.2234398893408719,
+        0.3766211914754394
+      ],
+      "ci95_standardized": [
+        -0.07642976724100115,
+        0.12882690770842123
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm",
+        "log_trail_a"
+      ],
+      "exposure": "seg_Cont",
+      "hc3_p": 0.6197622423344806,
+      "hc3_standard_error": 0.054490448591320025,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "executive_score",
+      "outcome_reference_sd": 0.3765845426185983,
+      "p_permutation": 0.5774845030993802,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.12881437161378623,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 200,
+      "seed": 301989440,
+      "t_statistic": 0.5565752087522076,
+      "test_id": "brain_cognition__seg_Cont__executive_score"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.14504908484849746,
+      "beta_standardized": 0.03859500539497529,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.23749498032884034,
+        0.5199738801293097
+      ],
+      "ci95_standardized": [
+        -0.06319322908272794,
+        0.1383558864214704
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm",
+        "log_trail_a"
+      ],
+      "exposure": "seg_SalVentAttn",
+      "hc3_p": 0.47314389922817324,
+      "hc3_standard_error": 0.05369861982888253,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "executive_score",
+      "outcome_reference_sd": 0.3765845426185983,
+      "p_permutation": 0.4339132173565287,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.10020251054468932,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 200,
+      "seed": 2329257625,
+      "t_statistic": 0.7740390549473071,
+      "test_id": "brain_cognition__seg_SalVentAttn__executive_score"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.050800556357588955,
+      "beta_standardized": 0.015709679851865884,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.25607168567502236,
+        0.3639441983466962
+      ],
+      "ci95_standardized": [
+        -0.07918819181359767,
+        0.11254693353602341
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm",
+        "log_trail_a"
+      ],
+      "exposure": "seg_SomMot",
+      "hc3_p": 0.7547594104236668,
+      "hc3_standard_error": 0.05022294601509374,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "executive_score",
+      "outcome_reference_sd": 0.3765845426185983,
+      "p_permutation": 0.7406518696260748,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.1164558624133207,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 200,
+      "seed": 699060662,
+      "t_statistic": 0.32951563140543316,
+      "test_id": "brain_cognition__seg_SomMot__executive_score"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 1.7378026180050001,
+      "beta_standardized": 0.01836967946547261,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -8.851785002863457,
+        12.877135086538662
+      ],
+      "ci95_standardized": [
+        -0.09356900002058312,
+        0.1361195118032821
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_global",
+      "hc3_p": 0.7626719588891087,
+      "hc3_standard_error": 0.06074949097300544,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "verbal_learning_total",
+      "outcome_reference_sd": 9.791199186369004,
+      "p_permutation": 0.7716456708658268,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.10349920570534976,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 2939919111,
+      "t_statistic": 0.3065542858543684,
+      "test_id": "brain_cognition__seg_global__verbal_learning_total"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -3.5342076937596874,
+      "beta_standardized": -0.049405575333429416,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -11.948092664454244,
+        5.113121189790382
+      ],
+      "ci95_standardized": [
+        -0.1670253825961559,
+        0.07147760290861954
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_Default",
+      "hc3_p": 0.4314802128915861,
+      "hc3_standard_error": 0.06267769289595082,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "verbal_learning_total",
+      "outcome_reference_sd": 9.791199186369004,
+      "p_permutation": 0.42191561687662466,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.13687362795935873,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 3062356070,
+      "t_statistic": -0.8085601548772062,
+      "test_id": "brain_cognition__seg_Default__verbal_learning_total"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 5.017048702507743,
+      "beta_standardized": 0.06591151591389122,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -4.204257645210671,
+        14.163163692456054
+      ],
+      "ci95_standardized": [
+        -0.05523346714770591,
+        0.18606867193450827
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_Cont",
+      "hc3_p": 0.285782490328112,
+      "hc3_standard_error": 0.06158415914619723,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "verbal_learning_total",
+      "outcome_reference_sd": 9.791199186369004,
+      "p_permutation": 0.26494701059788045,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.12863195461225313,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 410932781,
+      "t_statistic": 1.1213035676146976,
+      "test_id": "brain_cognition__seg_Cont__verbal_learning_total"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 1.0134032811801235,
+      "beta_standardized": 0.010371122978245119,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -9.951119737682037,
+        12.614491035363441
+      ],
+      "ci95_standardized": [
+        -0.10183930572097592,
+        0.12909612615757024
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_SalVentAttn",
+      "hc3_p": 0.861157864159405,
+      "hc3_standard_error": 0.05922133012281249,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "verbal_learning_total",
+      "outcome_reference_sd": 9.791199186369004,
+      "p_permutation": 0.8682263547290542,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.1002026860896631,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 2603605370,
+      "t_statistic": 0.17151706873773773,
+      "test_id": "brain_cognition__seg_SalVentAttn__verbal_learning_total"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 5.0146984115953686,
+      "beta_standardized": 0.05971184920601636,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -3.6285736168938922,
+        14.278842764823542
+      ],
+      "ci95_standardized": [
+        -0.043206753998186465,
+        0.17002340640028862
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_SomMot",
+      "hc3_p": 0.27881604097842844,
+      "hc3_standard_error": 0.054987455410729184,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "verbal_learning_total",
+      "outcome_reference_sd": 9.791199186369004,
+      "p_permutation": 0.3089382123575285,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.11658739197768352,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 702601744,
+      "t_statistic": 1.0374097188776206,
+      "test_id": "brain_cognition__seg_SomMot__verbal_learning_total"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -1.1891918586739476,
+      "beta_standardized": -0.013368771842007195,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -13.760759073221498,
+        11.395897812387076
+      ],
+      "ci95_standardized": [
+        -0.15469702981978445,
+        0.12811150419286782
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_global",
+      "hc3_p": 0.8571907421264747,
+      "hc3_standard_error": 0.07419568500291704,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "semantic_fluency",
+      "outcome_reference_sd": 9.206560951042663,
+      "p_permutation": 0.8484303139372126,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.10349920570534976,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 2263566396,
+      "t_statistic": -0.18403229812029462,
+      "test_id": "brain_cognition__seg_global__semantic_fluency"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -1.4654007747884226,
+      "beta_standardized": -0.021786063387440133,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -11.34059066946797,
+        8.460234710771633
+      ],
+      "ci95_standardized": [
+        -0.16860017506931735,
+        0.12577802117519954
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_Default",
+      "hc3_p": 0.7805562231505364,
+      "hc3_standard_error": 0.0780952159876547,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "semantic_fluency",
+      "outcome_reference_sd": 9.206560951042663,
+      "p_permutation": 0.7696460707858428,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.13687362795935873,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 1447422156,
+      "t_statistic": -0.29374117601604643,
+      "test_id": "brain_cognition__seg_Default__semantic_fluency"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -3.048878261008924,
+      "beta_standardized": -0.04259822665313149,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -13.3848113293036,
+        7.1794312253370025
+      ],
+      "ci95_standardized": [
+        -0.18700950904035066,
+        0.10030936377114338
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_Cont",
+      "hc3_p": 0.5743830056314752,
+      "hc3_standard_error": 0.07572637771506074,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "semantic_fluency",
+      "outcome_reference_sd": 9.206560951042663,
+      "p_permutation": 0.562887422515497,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.12863195461225313,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 3310211736,
+      "t_statistic": -0.5965475739306684,
+      "test_id": "brain_cognition__seg_Cont__semantic_fluency"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 4.817516343346912,
+      "beta_standardized": 0.052433050783152885,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -7.513346649133557,
+        16.70964497214572
+      ],
+      "ci95_standardized": [
+        -0.08177402178396366,
+        0.18186501112817932
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_SalVentAttn",
+      "hc3_p": 0.45569384281225656,
+      "hc3_standard_error": 0.07015366022963343,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "semantic_fluency",
+      "outcome_reference_sd": 9.206560951042663,
+      "p_permutation": 0.4851029794041192,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.1002026860896631,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 104421047,
+      "t_statistic": 0.7162589879266515,
+      "test_id": "brain_cognition__seg_SalVentAttn__semantic_fluency"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -1.4157920657647414,
+      "beta_standardized": -0.01792889933689239,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -13.667518867973321,
+        10.607468344718216
+      ],
+      "ci95_standardized": [
+        -0.17307878458593468,
+        0.1343277990959777
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_SomMot",
+      "hc3_p": 0.823190995225648,
+      "hc3_standard_error": 0.08013464546894562,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "semantic_fluency",
+      "outcome_reference_sd": 9.206560951042663,
+      "p_permutation": 0.7898420315936813,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        26
+      ],
+      "predictor_reference_sd": 0.11658739197768352,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 1562783184,
+      "t_statistic": -0.2563400487090528,
+      "test_id": "brain_cognition__seg_SomMot__semantic_fluency"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.16795469053178888,
+      "beta_standardized": 0.0073034911345395415,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -2.8377576858551556,
+        3.0232531154516553
+      ],
+      "ci95_standardized": [
+        -0.12339957898759514,
+        0.1314658272195802
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_global",
+      "hc3_p": 0.9121131600920104,
+      "hc3_standard_error": 0.0660878459945106,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "working_memory_correct",
+      "outcome_reference_sd": 2.374669083143559,
+      "p_permutation": 0.9138172365526894,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 0.10326222233681254,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 202,
+      "seed": 791493513,
+      "t_statistic": 0.10660441463376485,
+      "test_id": "brain_cognition__seg_global__working_memory_correct"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.07067251903234807,
+      "beta_standardized": -0.004063734087655854,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -2.3558631179038567,
+        2.1726720948908884
+      ],
+      "ci95_standardized": [
+        -0.1354642708249171,
+        0.12493062047590936
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_Default",
+      "hc3_p": 0.9527571223651299,
+      "hc3_standard_error": 0.0685071056922773,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "working_memory_correct",
+      "outcome_reference_sd": 2.374669083143559,
+      "p_permutation": 0.9520095980803839,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 0.1365456309213482,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 202,
+      "seed": 3229213712,
+      "t_statistic": -0.058101573988468824,
+      "test_id": "brain_cognition__seg_Default__working_memory_correct"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.4297818084979557,
+      "beta_standardized": 0.023262141223694202,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -2.0417529876275133,
+        3.0901031813617448
+      ],
+      "ci95_standardized": [
+        -0.11051083457460181,
+        0.16725327870866727
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_Cont",
+      "hc3_p": 0.7531902226926176,
+      "hc3_standard_error": 0.07388005930444536,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "working_memory_correct",
+      "outcome_reference_sd": 2.374669083143559,
+      "p_permutation": 0.7242551489702059,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 0.12853007381741857,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 202,
+      "seed": 3773053559,
+      "t_statistic": 0.3453075054890827,
+      "test_id": "brain_cognition__seg_Cont__working_memory_correct"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.03586420829171087,
+      "beta_standardized": -0.001509704173335538,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -3.839902586182171,
+        3.6392758305177755
+      ],
+      "ci95_standardized": [
+        -0.1616407341940686,
+        0.1531953490946487
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_SalVentAttn",
+      "hc3_p": 0.985219107288669,
+      "hc3_standard_error": 0.08138956628379662,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "working_memory_correct",
+      "outcome_reference_sd": 2.374669083143559,
+      "p_permutation": 0.9830033993201359,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 0.09996171659367989,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 202,
+      "seed": 4222319320,
+      "t_statistic": -0.021853493615147136,
+      "test_id": "brain_cognition__seg_SalVentAttn__working_memory_correct"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.09221953440706225,
+      "beta_standardized": 0.004517602244997458,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -2.0932749990873445,
+        2.2128030400191054
+      ],
+      "ci95_standardized": [
+        -0.10254425915372924,
+        0.10839963621158737
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "seg_SomMot",
+      "hc3_p": 0.9349951104044751,
+      "hc3_standard_error": 0.0553196793374209,
+      "hrv_provisional": false,
+      "n": 208,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "working_memory_correct",
+      "outcome_reference_sd": 2.374669083143559,
+      "p_permutation": 0.9426114777044591,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        106,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 0.11632904514332328,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 202,
+      "seed": 2850804575,
+      "t_statistic": 0.06848588093273218,
+      "test_id": "brain_cognition__seg_SomMot__working_memory_correct"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.00035591320998427847,
+      "beta_standardized": -0.012948004156633455,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.003487777710992434,
+        0.0026299718759968415
+      ],
+      "ci95_standardized": [
+        -0.12688419264162282,
+        0.09567750178123588
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm",
+        "log_trail_a"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.8262214270805786,
+      "hc3_standard_error": 0.058896719292058065,
+      "hrv_provisional": false,
+      "n": 204,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "executive_score",
+      "outcome_reference_sd": 0.37906339612084206,
+      "p_permutation": 0.8094381123775245,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        26
+      ],
+      "predictor_reference_sd": 13.790200225546727,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 197,
+      "seed": 1474252792,
+      "t_statistic": -0.23646452565009654,
+      "test_id": "vascular_cognition__pulse_pressure__executive_score"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0007865718890319445,
+      "beta_standardized": -0.03894846367223271,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0031359395435247477,
+        0.0015131806203102915
+      ],
+      "ci95_standardized": [
+        -0.15528145499785495,
+        0.07492774817088385
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm",
+        "log_trail_a"
+      ],
+      "exposure": "systolic",
+      "hc3_p": 0.5273092927210661,
+      "hc3_standard_error": 0.06150632980124794,
+      "hrv_provisional": false,
+      "n": 204,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "executive_score",
+      "outcome_reference_sd": 0.37906339612084206,
+      "p_permutation": 0.5152969406118776,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        26
+      ],
+      "predictor_reference_sd": 18.769977822950363,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 197,
+      "seed": 649187031,
+      "t_statistic": -0.6323615731977807,
+      "test_id": "vascular_cognition__systolic__executive_score"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.001284801038918355,
+      "beta_standardized": -0.03595744031894369,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.004821282247494234,
+        0.0021161560118611324
+      ],
+      "ci95_standardized": [
+        -0.1349321516901989,
+        0.05922438665377351
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm",
+        "log_trail_a"
+      ],
+      "exposure": "diastolic",
+      "hc3_p": 0.4776133473135106,
+      "hc3_standard_error": 0.05053719676785542,
+      "hrv_provisional": false,
+      "n": 204,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "executive_score",
+      "outcome_reference_sd": 0.37906339612084206,
+      "p_permutation": 0.5020995800839833,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        26
+      ],
+      "predictor_reference_sd": 10.608762781345666,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 197,
+      "seed": 3439692539,
+      "t_statistic": -0.6716325214186454,
+      "test_id": "vascular_cognition__diastolic__executive_score"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.00166302096405874,
+      "beta_standardized": -0.048113325715696695,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.004813214680225963,
+        0.0015418310723363845
+      ],
+      "ci95_standardized": [
+        -0.13925246323058676,
+        0.04460714698439734
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm",
+        "log_trail_a"
+      ],
+      "exposure": "resting_pulse",
+      "hc3_p": 0.3276554114998581,
+      "hc3_standard_error": 0.04902964884361928,
+      "hrv_provisional": false,
+      "n": 202,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "executive_score",
+      "outcome_reference_sd": 0.37600484051648764,
+      "p_permutation": 0.3223355328934213,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        102,
+        29,
+        26
+      ],
+      "predictor_reference_sd": 10.878301448645699,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 195,
+      "seed": 2861176497,
+      "t_statistic": -1.0087894341961903,
+      "test_id": "vascular_cognition__resting_pulse__executive_score"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.05696859630548254,
+      "beta_standardized": -0.07434680926236593,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.503474527581221,
+        0.36519381894121195
+      ],
+      "ci95_standardized": [
+        -0.6570589254090237,
+        0.4765958257954186
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm",
+        "log_trail_a"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.7779687810341642,
+      "hc3_standard_error": 0.25664004101171894,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "executive_score",
+      "outcome_reference_sd": 0.3455896312944712,
+      "p_permutation": 0.7752449510097981,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 10,
+      "seed": 3247197846,
+      "t_statistic": -0.26160743419612115,
+      "test_id": "vascular_cognition__log_rmssd__executive_score"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.005264673084762003,
+      "beta_standardized": -0.03357639848891473,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.056016799181629294,
+        0.04125595295025368
+      ],
+      "ci95_standardized": [
+        -0.35725720118116766,
+        0.2631172522956866
+      ],
+      "covariates": [
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm",
+        "log_trail_a",
+        "pulse_pressure",
+        "seg_Cont"
+      ],
+      "exposure": "pulse_pressure_control_interaction",
+      "hc3_p": 0.8462941066684776,
+      "hc3_standard_error": 0.1722554716012359,
+      "hrv_provisional": false,
+      "n": 55,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "executive_score",
+      "outcome_reference_sd": 0.31149313762546954,
+      "p_permutation": 0.8016396720655868,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        29,
+        26
+      ],
+      "predictor_reference_sd": 1.9866034504111907,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 47,
+      "seed": 2288426659,
+      "t_statistic": -0.2520198735932993,
+      "test_id": "A2_older_interaction__pulse_pressure_control_interaction__executive_score"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0006875974236421576,
+      "beta_standardized": -0.0718788656615897,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.002194674093127937,
+        0.0007049348691552861
+      ],
+      "ci95_standardized": [
+        -0.22942302993998925,
+        0.07369125743925559
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.36155240187238313,
+      "hc3_standard_error": 0.078597692058819,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "signed_seg_global",
+      "outcome_reference_sd": 0.13185731383700705,
+      "p_permutation": 0.356128774245151,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 965639393,
+      "t_statistic": -0.9127281440690399,
+      "test_id": "signed_sensitivity__pulse_pressure__signed_seg_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0005635597049648251,
+      "beta_standardized": -0.06947121918513728,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.002044056261418048,
+        0.0008475505255492661
+      ],
+      "ci95_standardized": [
+        -0.25197521986173355,
+        0.10447937957982005
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure_two_occasions",
+      "hc3_p": 0.4559801080680074,
+      "hc3_standard_error": 0.09300931301863785,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_global",
+      "outcome_reference_sd": 0.10317421779826257,
+      "p_permutation": 0.4123175364927015,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        105,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 12.718508147003808,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 1069735459,
+      "t_statistic": -0.8391768470741517,
+      "test_id": "two_occasion_sensitivity__pulse_pressure_two_occasions__seg_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0002473235917476544,
+      "beta_standardized": -0.03061614785790281,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.002001673695479801,
+        0.0013522194319870937
+      ],
+      "ci95_standardized": [
+        -0.24778686655421145,
+        0.16739102717013185
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.7946549917654053,
+      "hc3_standard_error": 0.1173906145026359,
+      "hrv_provisional": false,
+      "n": 136,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_global",
+      "outcome_reference_sd": 0.0982292214169305,
+      "p_permutation": 0.760247950409918,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        35,
+        87,
+        8,
+        6
+      ],
+      "predictor_reference_sd": 12.159779605400056,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 130,
+      "seed": 3637535327,
+      "t_statistic": -0.3061814901455298,
+      "test_id": "low_motion_sensitivity__pulse_pressure__seg_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.00039136488524303806,
+      "beta_standardized": -0.030836054879685448,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0024365114976203457,
+        0.0015508646633447195
+      ],
+      "ci95_standardized": [
+        -0.19197532811087087,
+        0.1221942736128838
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.7084717140945073,
+      "hc3_standard_error": 0.082351284240538,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "signed_seg_Default",
+      "outcome_reference_sd": 0.17494206345827354,
+      "p_permutation": 0.672865426914617,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 3180014349,
+      "t_statistic": -0.397682604113399,
+      "test_id": "signed_sensitivity__pulse_pressure__signed_seg_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.00046020887714131784,
+      "beta_standardized": -0.04277795155635727,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0024240746379874108,
+        0.0015062431989514308
+      ],
+      "ci95_standardized": [
+        -0.22532583047279459,
+        0.14001033399677543
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure_two_occasions",
+      "hc3_p": 0.666689961955739,
+      "hc3_standard_error": 0.09917662066220577,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Default",
+      "outcome_reference_sd": 0.13682680306779396,
+      "p_permutation": 0.5844831033793242,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        105,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 12.718508147003808,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 1281422527,
+      "t_statistic": -0.5272078567617777,
+      "test_id": "two_occasion_sensitivity__pulse_pressure_two_occasions__seg_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -4.05466367652122e-05,
+      "beta_standardized": -0.0038913634320337682,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0022043141445887908,
+        0.0018190181120737235
+      ],
+      "ci95_standardized": [
+        -0.2115536118232894,
+        0.17457577565604399
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.9723906409767795,
+      "hc3_standard_error": 0.11221803418804323,
+      "hrv_provisional": false,
+      "n": 136,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Default",
+      "outcome_reference_sd": 0.1267006218813933,
+      "p_permutation": 0.9642071585682863,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        35,
+        87,
+        8,
+        6
+      ],
+      "predictor_reference_sd": 12.159779605400056,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 130,
+      "seed": 512081983,
+      "t_statistic": -0.04037578700850019,
+      "test_id": "low_motion_sensitivity__pulse_pressure__seg_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0016393974035296946,
+      "beta_standardized": -0.13668043977803618,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.003436597261696376,
+        0.0001604677567956054
+      ],
+      "ci95_standardized": [
+        -0.28651724350504476,
+        0.013378576495117056
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.08067540700056136,
+      "hc3_standard_error": 0.0778488235304834,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "signed_seg_Cont",
+      "outcome_reference_sd": 0.16532901320923257,
+      "p_permutation": 0.09398120375924815,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 448968242,
+      "t_statistic": -1.7306150380764018,
+      "test_id": "signed_sensitivity__pulse_pressure__signed_seg_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0017392964497252152,
+      "beta_standardized": -0.171971064836526,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0033059129892282217,
+        -0.00014837584806445567
+      ],
+      "ci95_standardized": [
+        -0.3268685893680163,
+        -0.01467050231241389
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure_two_occasions",
+      "hc3_p": 0.034985653779989356,
+      "hc3_standard_error": 0.08100757810636645,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Cont",
+      "outcome_reference_sd": 0.12863359360432639,
+      "p_permutation": 0.0637872425514897,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        105,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 12.718508147003808,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 3682635338,
+      "t_statistic": -2.060799021835345,
+      "test_id": "two_occasion_sensitivity__pulse_pressure_two_occasions__seg_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.00041365510126114126,
+      "beta_standardized": -0.04104508335428684,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.00261200988097162,
+        0.001741393933611929
+      ],
+      "ci95_standardized": [
+        -0.25917766506406265,
+        0.17279046949944019
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.719279267450335,
+      "hc3_standard_error": 0.11394960380393843,
+      "hrv_provisional": false,
+      "n": 136,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Cont",
+      "outcome_reference_sd": 0.12254707392279131,
+      "p_permutation": 0.6926614677064588,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        35,
+        87,
+        8,
+        6
+      ],
+      "predictor_reference_sd": 12.159779605400056,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 130,
+      "seed": 3184836257,
+      "t_statistic": -0.4019444127361004,
+      "test_id": "low_motion_sensitivity__pulse_pressure__seg_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.001026584350063835,
+      "beta_standardized": -0.11325400827567812,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0024325954161525934,
+        0.00036701198325507424
+      ],
+      "ci95_standardized": [
+        -0.26836682380282856,
+        0.04048919914496903
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.1671142885073014,
+      "hc3_standard_error": 0.08167732238807815,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "signed_seg_SalVentAttn",
+      "outcome_reference_sd": 0.12494309391938391,
+      "p_permutation": 0.11297740451909619,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 1344253536,
+      "t_statistic": -1.459800548437821,
+      "test_id": "signed_sensitivity__pulse_pressure__signed_seg_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0009674366186882967,
+      "beta_standardized": -0.12299109154016813,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0022794054081454684,
+        0.0003261608546457072
+      ],
+      "ci95_standardized": [
+        -0.2897828692803491,
+        0.04146512418037224
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure_two_occasions",
+      "hc3_p": 0.17285688461201013,
+      "hc3_standard_error": 0.08990942987684382,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SalVentAttn",
+      "outcome_reference_sd": 0.10004261578960288,
+      "p_permutation": 0.10817836432713457,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        105,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 12.718508147003808,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 2358355702,
+      "t_statistic": -1.5046013540342411,
+      "test_id": "two_occasion_sensitivity__pulse_pressure_two_occasions__seg_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.00028199019660466715,
+      "beta_standardized": -0.03539722796244209,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.001892673101518671,
+        0.0012572323295686454
+      ],
+      "ci95_standardized": [
+        -0.2375805330805953,
+        0.157815909585975
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.7383473204792446,
+      "hc3_standard_error": 0.10573981971218963,
+      "hrv_provisional": false,
+      "n": 136,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SalVentAttn",
+      "outcome_reference_sd": 0.09687025902803542,
+      "p_permutation": 0.7014597080583883,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        35,
+        87,
+        8,
+        6
+      ],
+      "predictor_reference_sd": 12.159779605400056,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 130,
+      "seed": 3235913266,
+      "t_statistic": -0.3625420793522874,
+      "test_id": "low_motion_sensitivity__pulse_pressure__seg_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0011527167480400952,
+      "beta_standardized": -0.11768415247123341,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0026592165344862325,
+        0.00035578373743591873
+      ],
+      "ci95_standardized": [
+        -0.27148702804100955,
+        0.03632298018952489
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.15217983758099562,
+      "hc3_standard_error": 0.08187392588823121,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "signed_seg_SomMot",
+      "outcome_reference_sd": 0.13501307146665123,
+      "p_permutation": 0.14117176564687062,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 377533539,
+      "t_statistic": -1.4498760085140554,
+      "test_id": "signed_sensitivity__pulse_pressure__signed_seg_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0007170091883658516,
+      "beta_standardized": -0.07825362082444011,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.0022226584438341094,
+        0.0009200576010923428
+      ],
+      "ci95_standardized": [
+        -0.2425785804536814,
+        0.10041410880189101
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure_two_occasions",
+      "hc3_p": 0.3842228956842142,
+      "hc3_standard_error": 0.08973549494377689,
+      "hrv_provisional": false,
+      "n": 207,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SomMot",
+      "outcome_reference_sd": 0.11653501918034624,
+      "p_permutation": 0.378124375124975,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        105,
+        30,
+        27
+      ],
+      "predictor_reference_sd": 12.718508147003808,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 201,
+      "seed": 499529614,
+      "t_statistic": -0.9108396225048977,
+      "test_id": "two_occasion_sensitivity__pulse_pressure_two_occasions__seg_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.00023322611888779707,
+      "beta_standardized": -0.023772198390232833,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.002502126600040759,
+        0.001740432023254114
+      ],
+      "ci95_standardized": [
+        -0.2550359720313464,
+        0.17739820710825155
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.8432670354637327,
+      "hc3_standard_error": 0.11999383743702398,
+      "hrv_provisional": false,
+      "n": 136,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SomMot",
+      "outcome_reference_sd": 0.11929810433786586,
+      "p_permutation": 0.8238352329534093,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        35,
+        87,
+        8,
+        6
+      ],
+      "predictor_reference_sd": 12.159779605400056,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 130,
+      "seed": 2011603752,
+      "t_statistic": -0.22894274343005952,
+      "test_id": "low_motion_sensitivity__pulse_pressure__seg_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0006602374520786275,
+      "beta_standardized": -0.08810295662669634,
+      "bootstrap_block_definition": "age bin and source-coded sex",
+      "ci95_raw": [
+        -0.0018674988258346047,
+        0.00041225482477461604
+      ],
+      "ci95_standardized": [
+        -0.24920150702586685,
+        0.05501182768701654
+      ],
+      "covariates": [
+        "male",
+        "mean_fd_mm",
+        "age_bin_25-30",
+        "age_bin_30-35",
+        "age_bin_35-40",
+        "age_bin_55-60",
+        "age_bin_60-65",
+        "age_bin_65-70",
+        "age_bin_70-75",
+        "age_bin_75-80"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.32158483093878626,
+      "hc3_standard_error": 0.08865632329610246,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_global",
+      "outcome_reference_sd": 0.10329537372202256,
+      "p_permutation": 0.3001399720055989,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 193,
+      "seed": 3096319419,
+      "t_statistic": -1.0722953478747481,
+      "test_id": "categorical_age_sensitivity__pulse_pressure__seg_global"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.00043931808431027275,
+      "beta_standardized": -0.04460352134865264,
+      "bootstrap_block_definition": "age bin and source-coded sex",
+      "ci95_raw": [
+        -0.00212316149750088,
+        0.000973416228245845
+      ],
+      "ci95_standardized": [
+        -0.215562442254334,
+        0.0988299664145495
+      ],
+      "covariates": [
+        "male",
+        "mean_fd_mm",
+        "age_bin_25-30",
+        "age_bin_30-35",
+        "age_bin_35-40",
+        "age_bin_55-60",
+        "age_bin_60-65",
+        "age_bin_65-70",
+        "age_bin_70-75",
+        "age_bin_75-80"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.6166995056829614,
+      "hc3_standard_error": 0.08896767102974883,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Default",
+      "outcome_reference_sd": 0.13576290825666185,
+      "p_permutation": 0.5714857028594281,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 193,
+      "seed": 131901076,
+      "t_statistic": -0.55330207810754,
+      "test_id": "categorical_age_sensitivity__pulse_pressure__seg_Default"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0016670538031329108,
+      "beta_standardized": -0.17906343542627937,
+      "bootstrap_block_definition": "age bin and source-coded sex",
+      "ci95_raw": [
+        -0.0031946984629827825,
+        -0.00023392646582264713
+      ],
+      "ci95_standardized": [
+        -0.3431525010516669,
+        -0.025126769471154078
+      ],
+      "covariates": [
+        "male",
+        "mean_fd_mm",
+        "age_bin_25-30",
+        "age_bin_30-35",
+        "age_bin_35-40",
+        "age_bin_55-60",
+        "age_bin_60-65",
+        "age_bin_65-70",
+        "age_bin_70-75",
+        "age_bin_75-80"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.03656626884153191,
+      "hc3_standard_error": 0.08505702589152245,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_Cont",
+      "outcome_reference_sd": 0.12832577696091513,
+      "p_permutation": 0.03959208158368326,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 193,
+      "seed": 613820968,
+      "t_statistic": -2.17168508250201,
+      "test_id": "categorical_age_sensitivity__pulse_pressure__seg_Cont"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.0009094876181405388,
+      "beta_standardized": -0.12550344153251589,
+      "bootstrap_block_definition": "age bin and source-coded sex",
+      "ci95_raw": [
+        -0.002107499457640722,
+        0.00022488897376785933
+      ],
+      "ci95_standardized": [
+        -0.2908213698418372,
+        0.031033231907309656
+      ],
+      "covariates": [
+        "male",
+        "mean_fd_mm",
+        "age_bin_25-30",
+        "age_bin_30-35",
+        "age_bin_35-40",
+        "age_bin_55-60",
+        "age_bin_60-65",
+        "age_bin_65-70",
+        "age_bin_70-75",
+        "age_bin_75-80"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.16886723117765523,
+      "hc3_standard_error": 0.09087680519557842,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SalVentAttn",
+      "outcome_reference_sd": 0.09988777836728091,
+      "p_permutation": 0.10957808438312337,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 193,
+      "seed": 2236768611,
+      "t_statistic": -1.5431683071070628,
+      "test_id": "categorical_age_sensitivity__pulse_pressure__seg_SalVentAttn"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -0.001049670723490307,
+      "beta_standardized": -0.12369817785201234,
+      "bootstrap_block_definition": "age bin and source-coded sex",
+      "ci95_raw": [
+        -0.0024461774429834463,
+        0.0002943207009134676
+      ],
+      "ci95_standardized": [
+        -0.28826915491517113,
+        0.03468414769735095
+      ],
+      "covariates": [
+        "male",
+        "mean_fd_mm",
+        "age_bin_25-30",
+        "age_bin_30-35",
+        "age_bin_35-40",
+        "age_bin_55-60",
+        "age_bin_60-65",
+        "age_bin_65-70",
+        "age_bin_70-75",
+        "age_bin_75-80"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.18239877152717474,
+      "hc3_standard_error": 0.09243477045234155,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "seg_SomMot",
+      "outcome_reference_sd": 0.1169663614760932,
+      "p_permutation": 0.14897020595880825,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.8689928680930481,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 193,
+      "seed": 210453627,
+      "t_statistic": -1.450269415864547,
+      "test_id": "categorical_age_sensitivity__pulse_pressure__seg_SomMot"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.15761315939903892,
+      "beta_standardized": 0.04970662823093729,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.2141853421621691,
+        0.5415647181507256
+      ],
+      "ci95_standardized": [
+        -0.0675478571457147,
+        0.1707938360651541
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm",
+        "log_trail_a"
+      ],
+      "exposure": "seg_global",
+      "hc3_p": 0.43657014173947306,
+      "hc3_standard_error": 0.06369014816989459,
+      "hrv_provisional": false,
+      "n": 135,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "executive_score",
+      "outcome_reference_sd": 0.3358490148542364,
+      "p_permutation": 0.45810837832433515,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        30,
+        74,
+        16,
+        15
+      ],
+      "predictor_reference_sd": 0.10591705785695875,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 128,
+      "seed": 1302596988,
+      "t_statistic": 0.7474308541443353,
+      "test_id": "unflagged_trail_sensitivity__seg_global__executive_score"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": -4.230741626400449e-06,
+      "beta_standardized": -0.002149462713311722,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.00032173553029657886,
+        0.0003335305273818975
+      ],
+      "ci95_standardized": [
+        -0.16346035446944893,
+        0.16945289872701053
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "pulse_pressure",
+      "hc3_p": 0.9808318154275915,
+      "hc3_standard_error": 0.08935138815140117,
+      "hrv_provisional": false,
+      "n": 205,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "global_efficiency",
+      "outcome_reference_sd": 0.027130499267400462,
+      "p_permutation": 0.9784043191361728,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        45,
+        104,
+        29,
+        27
+      ],
+      "predictor_reference_sd": 13.783870942368097,
+      "q_bh": 0.9830033993201359,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 199,
+      "seed": 989932976,
+      "t_statistic": -0.026540096449462904,
+      "test_id": "efficiency__pulse_pressure__global_efficiency"
+    },
+    {
+      "age_measure": "public five-year age-bin midpoint with categorical sensitivity",
+      "beta_raw": 0.00802072662155496,
+      "beta_standardized": 0.15519220376106296,
+      "bootstrap_block_definition": "age stratum and source-coded sex",
+      "ci95_raw": [
+        -0.05350356176316097,
+        0.04178730122461594
+      ],
+      "ci95_standardized": [
+        -1.0352348422868134,
+        0.8085381377851112
+      ],
+      "covariates": [
+        "older",
+        "age_midpoint_within_stratum",
+        "male",
+        "mean_fd_mm"
+      ],
+      "exposure": "log_rmssd",
+      "hc3_p": 0.7837318848500764,
+      "hc3_standard_error": 0.5517764685443955,
+      "hrv_provisional": true,
+      "n": 17,
+      "n_bootstraps": 5000,
+      "n_permutations": 5000,
+      "outcome": "global_efficiency",
+      "outcome_reference_sd": 0.02330941283437464,
+      "p_permutation": 0.7032593481303739,
+      "passes_q_lt_0_05": false,
+      "permutation_block_sizes": [
+        4,
+        8,
+        2,
+        3
+      ],
+      "predictor_reference_sd": 0.4510114004411362,
+      "q_bh": 0.9754790614910726,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "residual_df": 11,
+      "seed": 453747922,
+      "t_statistic": 0.39216053235588566,
+      "test_id": "efficiency__log_rmssd__global_efficiency"
+    }
+  ],
+  "descriptive_age_context": [
+    {
+      "age_stratum_in_sample_r2": 0.38077818210944925,
+      "descriptive_cohen_d": 1.7512603090178052,
+      "interpretation": "Descriptive cohort contrast; no new hypothesis test or causal aging claim",
+      "n_older": 56,
+      "n_younger": 149,
+      "older_mean": 151.32142857142858,
+      "older_minus_younger": 25.992569511025906,
+      "older_sd": 17.56557288133099,
+      "variable": "systolic",
+      "younger_mean": 125.32885906040268,
+      "younger_sd": 13.692789063522081
+    },
+    {
+      "age_stratum_in_sample_r2": 0.23783420278420042,
+      "descriptive_cohen_d": 1.2475277911803753,
+      "interpretation": "Descriptive cohort contrast; no new hypothesis test or causal aging claim",
+      "n_older": 56,
+      "n_younger": 149,
+      "older_mean": 86.25,
+      "older_minus_younger": 11.59228187919463,
+      "older_sd": 9.389065206640407,
+      "variable": "diastolic",
+      "younger_mean": 74.65771812080537,
+      "younger_sd": 9.255949008888413
+    },
+    {
+      "age_stratum_in_sample_r2": 0.21670379181207022,
+      "descriptive_cohen_d": 1.174648815106323,
+      "interpretation": "Descriptive cohort contrast; no new hypothesis test or causal aging claim",
+      "n_older": 56,
+      "n_younger": 149,
+      "older_mean": 65.07142857142857,
+      "older_minus_younger": 14.400287631831254,
+      "older_sd": 15.684221536142786,
+      "variable": "pulse_pressure",
+      "younger_mean": 50.671140939597315,
+      "younger_sd": 10.710845067866478
+    },
+    {
+      "age_stratum_in_sample_r2": 0.35568913313546247,
+      "descriptive_cohen_d": 1.6593017537234571,
+      "interpretation": "Descriptive cohort contrast; no new hypothesis test or causal aging claim",
+      "n_older": 56,
+      "n_younger": 149,
+      "older_mean": 107.94047619047619,
+      "older_minus_younger": 16.392377756471717,
+      "older_sd": 10.341855165006338,
+      "variable": "mean_arterial_pressure",
+      "younger_mean": 91.54809843400447,
+      "younger_sd": 9.701480787370697
+    },
+    {
+      "age_stratum_in_sample_r2": 0.401580913526566,
+      "descriptive_cohen_d": 1.8351156095713406,
+      "interpretation": "Descriptive cohort contrast; no new hypothesis test or causal aging claim",
+      "n_older": 56,
+      "n_younger": 151,
+      "older_mean": 87.95428571428572,
+      "older_minus_younger": 36.265080416272475,
+      "older_sd": 28.266146848524254,
+      "variable": "trail_b_seconds",
+      "younger_mean": 51.68920529801324,
+      "younger_sd": 15.516505170223475
+    },
+    {
+      "age_stratum_in_sample_r2": 0.38370577491281155,
+      "descriptive_cohen_d": -1.7676030194247527,
+      "interpretation": "Descriptive cohort contrast; no new hypothesis test or causal aging claim",
+      "n_older": 56,
+      "n_younger": 151,
+      "older_mean": -4.428184163087535,
+      "older_minus_younger": -0.5251090654269985,
+      "older_sd": 0.31475487059666685,
+      "variable": "executive_score",
+      "younger_mean": -3.903075097660537,
+      "younger_sd": 0.29032147667127184
+    },
+    {
+      "age_stratum_in_sample_r2": 0.02268543731003736,
+      "descriptive_cohen_d": -0.3399349113334703,
+      "interpretation": "Descriptive cohort contrast; no new hypothesis test or causal aging claim",
+      "n_older": 57,
+      "n_younger": 151,
+      "older_mean": 0.47922160359322613,
+      "older_minus_younger": -0.03487004265965682,
+      "older_sd": 0.09766726515322333,
+      "variable": "seg_global",
+      "younger_mean": 0.514091646252883,
+      "younger_sd": 0.10435290674955096
+    },
+    {
+      "age_stratum_in_sample_r2": 0.01759206671751601,
+      "descriptive_cohen_d": -0.2985739250817521,
+      "interpretation": "Descriptive cohort contrast; no new hypothesis test or causal aging claim",
+      "n_older": 57,
+      "n_younger": 151,
+      "older_mean": 0.4588747641331953,
+      "older_minus_younger": -0.04060445387639178,
+      "older_sd": 0.14080087867317423,
+      "variable": "seg_Default",
+      "younger_mean": 0.49947921800958706,
+      "younger_sd": 0.13415617906332575
+    },
+    {
+      "age_stratum_in_sample_r2": 0.01698402403024324,
+      "descriptive_cohen_d": -0.29327793247493317,
+      "interpretation": "Descriptive cohort contrast; no new hypothesis test or causal aging claim",
+      "n_older": 57,
+      "n_younger": 151,
+      "older_mean": 0.38922392612690493,
+      "older_minus_younger": -0.037554543590384015,
+      "older_sd": 0.12722615809039287,
+      "variable": "seg_Cont",
+      "younger_mean": 0.42677846971728894,
+      "younger_sd": 0.1283576338270311
+    },
+    {
+      "age_stratum_in_sample_r2": 0.022148170297652592,
+      "descriptive_cohen_d": -0.3357931069934454,
+      "interpretation": "Descriptive cohort contrast; no new hypothesis test or causal aging claim",
+      "n_older": 57,
+      "n_younger": 151,
+      "older_mean": 0.45041674127378306,
+      "older_minus_younger": -0.03335339647533231,
+      "older_sd": 0.092843069334955,
+      "variable": "seg_SalVentAttn",
+      "younger_mean": 0.48377013774911537,
+      "younger_sd": 0.10164198600332101
+    },
+    {
+      "age_stratum_in_sample_r2": 1.565887760002216e-05,
+      "descriptive_cohen_d": 0.008829235304644623,
+      "interpretation": "Descriptive cohort contrast; no new hypothesis test or causal aging claim",
+      "n_older": 57,
+      "n_younger": 151,
+      "older_mean": 0.6021552732047273,
+      "older_minus_younger": 0.0010320622938512214,
+      "older_sd": 0.10401246730603655,
+      "variable": "seg_SomMot",
+      "younger_mean": 0.6011232109108761,
+      "younger_sd": 0.12134973201589061
+    },
+    {
+      "age_stratum_in_sample_r2": 0.01713286843952433,
+      "descriptive_cohen_d": 0.2945825452532688,
+      "interpretation": "Descriptive cohort contrast; no new hypothesis test or causal aging claim",
+      "n_older": 57,
+      "n_younger": 151,
+      "older_mean": 0.7203331056015633,
+      "older_minus_younger": 0.03633815436536669,
+      "older_sd": 0.13333552911514995,
+      "variable": "within_global",
+      "younger_mean": 0.6839949512361966,
+      "younger_sd": 0.11941492281844562
+    },
+    {
+      "age_stratum_in_sample_r2": 0.02072599399556363,
+      "descriptive_cohen_d": 0.3245973327356862,
+      "interpretation": "Descriptive cohort contrast; no new hypothesis test or causal aging claim",
+      "n_older": 57,
+      "n_younger": 151,
+      "older_mean": 0.38407340471892026,
+      "older_minus_younger": 0.042316391847393164,
+      "older_sd": 0.13592874131084096,
+      "variable": "between_global",
+      "younger_mean": 0.3417570128715271,
+      "younger_sd": 0.12822711849489865
+    },
+    {
+      "age_stratum_in_sample_r2": 0.3195576751851865,
+      "descriptive_cohen_d": 1.5290382255660189,
+      "interpretation": "Descriptive cohort contrast; no new hypothesis test or causal aging claim",
+      "n_older": 57,
+      "n_younger": 151,
+      "older_mean": 0.24243784345349392,
+      "older_minus_younger": 0.07799657085008904,
+      "older_sd": 0.0610927420483417,
+      "variable": "mean_fd_mm",
+      "younger_mean": 0.16444127260340488,
+      "younger_sd": 0.046691226460918625
+    }
+  ],
+  "descriptive_indirect_effects": {
+    "log_rmssd": {
+      "n": 17,
+      "status": "not estimable"
+    },
+    "pulse_pressure": {
+      "causal_interpretation": false,
+      "ci95": [
+        -0.012092716576226967,
+        0.012089475404110726
+      ],
+      "limitation": "Cross-sectional descriptive path product; no causal mediation claim",
+      "n": 204,
+      "n_bootstraps": 5000,
+      "path_a": -0.07908164424815137,
+      "path_b": -0.002740193273667647,
+      "product": 0.00021669898963936214,
+      "rejected_rank_deficient_bootstrap_draws": 0,
+      "seed": 493550185,
+      "unit": "standardized outcome per standardized exposure"
+    }
+  },
+  "fdr_family_size": 105,
+  "limitations": [
+    "Cross-sectional healthy volunteers; no causal mediation, clinical diagnosis, or treatment claims",
+    "Public ages are interval coded and the cohort has a large age gap",
+    "MRI BOLD combines neural and vascular contributions",
+    "Automated in-scanner ECG HRV requires independent trace validation",
+    "Within-dataset cross validation is not external or prospective validation",
+    "Human ownership and current contest compliance remain required before submission"
+  ],
+  "methods": {
+    "age": "Five-year public age bins; midpoint is an approximation, not exact age",
+    "blood_pressure": "Left-arm seated BP before MRI; pulse pressure equals systolic minus diastolic",
+    "censoring": "FD above 0.5 mm plus one neighbor on each side; retain at least 300 frames; mean FD at most 0.5 mm",
+    "connectivity": "Pearson correlation of retained regional time series; Fisher transformation; negative Fisher z set to zero in primary segregation",
+    "head_motion": "Power-style FD from FSL rotations at radius 50 mm and translations; mean FD excludes first frame",
+    "hrv": "Automated dual-detector ECG estimates with conservative QC; provisional sensitivity analysis; no independent trace validation",
+    "inference": "OLS with HC3 descriptive standard errors; blocked Freedman-Lane studentized residual permutations; stratified percentile bootstrap",
+    "multiple_testing": "One Benjamini-Hochberg family across every executed association, sensitivity model, and added-feature prediction null test",
+    "networks": "All seven Yeo networks define between-network edges; four focal networks plus global endpoint",
+    "segregation": "(mean within-network Fisher z minus mean between-network Fisher z) divided by mean within-network Fisher z"
+  },
+  "n_bootstraps": 5000,
+  "n_permutations": 5000,
+  "network_connectivity_group_means": [
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.7689903474029862,
+      "source_network": "Vis",
+      "target_network": "Vis"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.39911414496872577,
+      "source_network": "Vis",
+      "target_network": "SomMot"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.4422534455673176,
+      "source_network": "Vis",
+      "target_network": "DorsAttn"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.3796838294002605,
+      "source_network": "Vis",
+      "target_network": "SalVentAttn"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.2848556108006433,
+      "source_network": "Vis",
+      "target_network": "Limbic"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.23959226028819805,
+      "source_network": "Vis",
+      "target_network": "Cont"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.23433085160569866,
+      "source_network": "Vis",
+      "target_network": "Default"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.3991141449687257,
+      "source_network": "SomMot",
+      "target_network": "Vis"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.9213719423968344,
+      "source_network": "SomMot",
+      "target_network": "SomMot"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.4645863275304023,
+      "source_network": "SomMot",
+      "target_network": "DorsAttn"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.4970195173049803,
+      "source_network": "SomMot",
+      "target_network": "SalVentAttn"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.30672210481837164,
+      "source_network": "SomMot",
+      "target_network": "Limbic"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.17509248725446122,
+      "source_network": "SomMot",
+      "target_network": "Cont"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.2846911755776333,
+      "source_network": "SomMot",
+      "target_network": "Default"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.4422534455673176,
+      "source_network": "DorsAttn",
+      "target_network": "Vis"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.46458632753040235,
+      "source_network": "DorsAttn",
+      "target_network": "SomMot"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.7124246006417424,
+      "source_network": "DorsAttn",
+      "target_network": "DorsAttn"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.509101388730662,
+      "source_network": "DorsAttn",
+      "target_network": "SalVentAttn"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.2500374153026969,
+      "source_network": "DorsAttn",
+      "target_network": "Limbic"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.3214739818540367,
+      "source_network": "DorsAttn",
+      "target_network": "Cont"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.1873359848678737,
+      "source_network": "DorsAttn",
+      "target_network": "Default"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.3796838294002605,
+      "source_network": "SalVentAttn",
+      "target_network": "Vis"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.4970195173049803,
+      "source_network": "SalVentAttn",
+      "target_network": "SomMot"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.5091013887306622,
+      "source_network": "SalVentAttn",
+      "target_network": "DorsAttn"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.7304077671210258,
+      "source_network": "SalVentAttn",
+      "target_network": "SalVentAttn"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.22830527232581294,
+      "source_network": "SalVentAttn",
+      "target_network": "Limbic"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.3486579343155583,
+      "source_network": "SalVentAttn",
+      "target_network": "Cont"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.22248542924653122,
+      "source_network": "SalVentAttn",
+      "target_network": "Default"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.28485561080064326,
+      "source_network": "Limbic",
+      "target_network": "Vis"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.3067221048183716,
+      "source_network": "Limbic",
+      "target_network": "SomMot"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.2500374153026969,
+      "source_network": "Limbic",
+      "target_network": "DorsAttn"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.22830527232581294,
+      "source_network": "Limbic",
+      "target_network": "SalVentAttn"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.6465303899192417,
+      "source_network": "Limbic",
+      "target_network": "Limbic"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.28592005919326513,
+      "source_network": "Limbic",
+      "target_network": "Cont"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.46714743763974564,
+      "source_network": "Limbic",
+      "target_network": "Default"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.23959226028819805,
+      "source_network": "Cont",
+      "target_network": "Vis"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.17509248725446122,
+      "source_network": "Cont",
+      "target_network": "SomMot"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.32147398185403664,
+      "source_network": "Cont",
+      "target_network": "DorsAttn"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.3486579343155583,
+      "source_network": "Cont",
+      "target_network": "SalVentAttn"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.28592005919326513,
+      "source_network": "Cont",
+      "target_network": "Limbic"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.5379341312896329,
+      "source_network": "Cont",
+      "target_network": "Cont"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.3501513901397768,
+      "source_network": "Cont",
+      "target_network": "Default"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.23433085160569866,
+      "source_network": "Default",
+      "target_network": "Vis"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.2846911755776333,
+      "source_network": "Default",
+      "target_network": "SomMot"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.1873359848678737,
+      "source_network": "Default",
+      "target_network": "DorsAttn"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.22248542924653122,
+      "source_network": "Default",
+      "target_network": "SalVentAttn"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.46714743763974576,
+      "source_network": "Default",
+      "target_network": "Limbic"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.35015139013977686,
+      "source_network": "Default",
+      "target_network": "Cont"
+    },
+    {
+      "age_stratum": "younger",
+      "mean_signed_fisher_z": 0.5768798043559262,
+      "source_network": "Default",
+      "target_network": "Default"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.7896939868260919,
+      "source_network": "Vis",
+      "target_network": "Vis"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.4060108674666545,
+      "source_network": "Vis",
+      "target_network": "SomMot"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.49039960214487105,
+      "source_network": "Vis",
+      "target_network": "DorsAttn"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.43011466247541524,
+      "source_network": "Vis",
+      "target_network": "SalVentAttn"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.2912179541071721,
+      "source_network": "Vis",
+      "target_network": "Limbic"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.30924585213130357,
+      "source_network": "Vis",
+      "target_network": "Cont"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.26409931197871667,
+      "source_network": "Vis",
+      "target_network": "Default"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.40601086746665443,
+      "source_network": "SomMot",
+      "target_network": "Vis"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 1.0130415875854817,
+      "source_network": "SomMot",
+      "target_network": "SomMot"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.5570509806775101,
+      "source_network": "SomMot",
+      "target_network": "DorsAttn"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.6045139307577797,
+      "source_network": "SomMot",
+      "target_network": "SalVentAttn"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.26156282152956195,
+      "source_network": "SomMot",
+      "target_network": "Limbic"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.23177806124154782,
+      "source_network": "SomMot",
+      "target_network": "Cont"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.26722043750263047,
+      "source_network": "SomMot",
+      "target_network": "Default"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.49039960214487105,
+      "source_network": "DorsAttn",
+      "target_network": "Vis"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.5570509806775101,
+      "source_network": "DorsAttn",
+      "target_network": "SomMot"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.755214384120259,
+      "source_network": "DorsAttn",
+      "target_network": "DorsAttn"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.5933144505846687,
+      "source_network": "DorsAttn",
+      "target_network": "SalVentAttn"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.2629853214912349,
+      "source_network": "DorsAttn",
+      "target_network": "Limbic"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.40900695930956216,
+      "source_network": "DorsAttn",
+      "target_network": "Cont"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.2308902737761753,
+      "source_network": "DorsAttn",
+      "target_network": "Default"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.43011466247541535,
+      "source_network": "SalVentAttn",
+      "target_network": "Vis"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.6045139307577797,
+      "source_network": "SalVentAttn",
+      "target_network": "SomMot"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.5933144505846686,
+      "source_network": "SalVentAttn",
+      "target_network": "DorsAttn"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.806295650744908,
+      "source_network": "SalVentAttn",
+      "target_network": "SalVentAttn"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.26481922707132605,
+      "source_network": "SalVentAttn",
+      "target_network": "Limbic"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.4358901054490046,
+      "source_network": "SalVentAttn",
+      "target_network": "Cont"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.27262366073858335,
+      "source_network": "SalVentAttn",
+      "target_network": "Default"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.2912179541071721,
+      "source_network": "Limbic",
+      "target_network": "Vis"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.26156282152956195,
+      "source_network": "Limbic",
+      "target_network": "SomMot"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.2629853214912349,
+      "source_network": "Limbic",
+      "target_network": "DorsAttn"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.26481922707132605,
+      "source_network": "Limbic",
+      "target_network": "SalVentAttn"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.5736020191330207,
+      "source_network": "Limbic",
+      "target_network": "Limbic"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.35393683001915377,
+      "source_network": "Limbic",
+      "target_network": "Cont"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.446989220221837,
+      "source_network": "Limbic",
+      "target_network": "Default"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.30924585213130357,
+      "source_network": "Cont",
+      "target_network": "Vis"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.23177806124154782,
+      "source_network": "Cont",
+      "target_network": "SomMot"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.40900695930956205,
+      "source_network": "Cont",
+      "target_network": "DorsAttn"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.4358901054490046,
+      "source_network": "Cont",
+      "target_network": "SalVentAttn"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.35393683001915377,
+      "source_network": "Cont",
+      "target_network": "Limbic"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.6117984509047373,
+      "source_network": "Cont",
+      "target_network": "Cont"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.41159942391619125,
+      "source_network": "Cont",
+      "target_network": "Default"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.26409931197871667,
+      "source_network": "Default",
+      "target_network": "Vis"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.26722043750263047,
+      "source_network": "Default",
+      "target_network": "SomMot"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.2308902737761753,
+      "source_network": "Default",
+      "target_network": "DorsAttn"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.2726236607385834,
+      "source_network": "Default",
+      "target_network": "SalVentAttn"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.44698922022183696,
+      "source_network": "Default",
+      "target_network": "Limbic"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.41159942391619136,
+      "source_network": "Default",
+      "target_network": "Cont"
+    },
+    {
+      "age_stratum": "older",
+      "mean_signed_fisher_z": 0.5846850157909602,
+      "source_network": "Default",
+      "target_network": "Default"
+    }
+  ],
+  "predictive_benchmark": {
+    "brain_increment_ci95": [
+      -0.010205371422792549,
+      -0.0007890635883473992
+    ],
+    "brain_increment_vs_vascular_rmse_log_seconds": -0.0054454758924641355,
+    "improvement_ci95": [
+      -0.022964504145941263,
+      -0.00432417766690903
+    ],
+    "improvement_vs_demographics_rmse_log_seconds": -0.013323496946694768,
+    "model_selection": "Fixed ridge alpha 10.0, fixed features, no outcome-driven selection",
+    "models": [
+      {
+        "ci95_rmse_log_seconds": [
+          0.26678019553444743,
+          0.3184670262623743
+        ],
+        "features": [
+          "older",
+          "age_midpoint",
+          "male"
+        ],
+        "folds": 10,
+        "mae_log_seconds": 0.23460130227471634,
+        "mae_seconds": 14.36375469339969,
+        "model": "demographics_only",
+        "n": 207,
+        "r2_oof": 0.39374873289838486,
+        "ridge_alpha": 10.0,
+        "rmse_log_seconds": 0.2932167795754604,
+        "rmse_seconds": 19.777522772698514
+      },
+      {
+        "ci95_rmse_log_seconds": [
+          0.2675794982102477,
+          0.31916448280506626
+        ],
+        "features": [
+          "older",
+          "age_midpoint",
+          "male",
+          "mean_fd_mm"
+        ],
+        "folds": 10,
+        "mae_log_seconds": 0.23553572642660384,
+        "mae_seconds": 14.407677491241296,
+        "model": "demographics_motion",
+        "n": 207,
+        "r2_oof": 0.3900729460768274,
+        "ridge_alpha": 10.0,
+        "rmse_log_seconds": 0.2941043435689401,
+        "rmse_seconds": 19.776560494872868
+      },
+      {
+        "ci95_rmse_log_seconds": [
+          0.2748350499372053,
+          0.32660764165732686
+        ],
+        "features": [
+          "older",
+          "age_midpoint",
+          "male",
+          "mean_fd_mm",
+          "pulse_pressure",
+          "mean_arterial_pressure",
+          "resting_pulse",
+          "log_rmssd"
+        ],
+        "folds": 10,
+        "mae_log_seconds": 0.2428839120593756,
+        "mae_seconds": 14.870367785469275,
+        "model": "demographics_motion_vascular",
+        "n": 207,
+        "r2_oof": 0.36073410931968664,
+        "ridge_alpha": 10.0,
+        "rmse_log_seconds": 0.301094800629691,
+        "rmse_seconds": 20.22224255770815
+      },
+      {
+        "ci95_rmse_log_seconds": [
+          0.2798647341006076,
+          0.3323745670521247
+        ],
+        "features": [
+          "older",
+          "age_midpoint",
+          "male",
+          "mean_fd_mm",
+          "pulse_pressure",
+          "mean_arterial_pressure",
+          "resting_pulse",
+          "log_rmssd",
+          "seg_global",
+          "seg_Default",
+          "seg_Cont",
+          "seg_SalVentAttn",
+          "seg_SomMot",
+          "global_efficiency"
+        ],
+        "folds": 10,
+        "mae_log_seconds": 0.246557904782778,
+        "mae_seconds": 15.118035628540124,
+        "model": "demographics_motion_vascular_brain",
+        "n": 207,
+        "r2_oof": 0.3374020164432747,
+        "ridge_alpha": 10.0,
+        "rmse_log_seconds": 0.30654027652215515,
+        "rmse_seconds": 20.653996816260648
+      }
+    ],
+    "n_permutations": 5000,
+    "null_hypothesis": "No predictive information beyond public age bins and sex in the combined added feature block",
+    "p_demographic_blocked_permutation": 0.767246550689862,
+    "q_bh_added_features": 0.9754790614910726,
+    "seed": 42,
+    "stratification": "age stratum and sex where every stratum has ten cases",
+    "target": "negative natural logarithm of Trail Making B seconds",
+    "uncertainty_limit": "Subject bootstrap conditional on the fitted outer folds; not external validation"
+  },
+  "sample": {
+    "bp1_left_available": 205,
+    "connectivity_qc_pass": 209,
+    "men": 133,
+    "model_eligible": 208,
+    "older": 57,
+    "provisional_hrv_available": 17,
+    "timeseries_subjects": 220,
+    "trail_b_available": 207,
+    "women": 75,
+    "younger": 151
+  },
+  "seed": 42,
+  "skipped_tests": [],
+  "status": "computed from real public LEMON recordings; exploratory research draft"
+}

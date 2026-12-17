@@ -1,0 +1,17 @@
+{
+  "subject_id": "sub-010003",
+  "n_parcels": 100,
+  "frames": 652,
+  "source_dimensions": [
+    91,
+    109,
+    91,
+    652
+  ],
+  "median_temporal_correlation": 0.9818701912376893,
+  "minimum_temporal_correlation": 0.9601298581388373,
+  "maximum_temporal_correlation": 0.9938179368702548,
+  "matching_parcels_above_r_0_95": 100,
+  "crosscheck_scope": "One record, not a validation of every participant or preprocessing assumption",
+  "method": "Mean of source-MRI voxels assigned to the Schaefer100 atlas, compared with supplied regional signals"
+}

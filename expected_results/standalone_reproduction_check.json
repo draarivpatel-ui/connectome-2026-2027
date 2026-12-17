@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-10T19:29:03.633275+00:00",
+  "finished_utc": "2026-11-10T19:29:25.270567+00:00",
+  "numeric_values_compared": 2696,
+  "tolerance": 1e-10,
+  "numeric_differences": [],
+  "other_differences": [],
+  "network_access": "Python socket connections disabled in the fresh process and Python child processes",
+  "scope": "Offline human inference and five human figures from checksummed frozen derived observations; no raw MRI/ECG extraction or full fly recomputation",
+  "table_numeric_values_compared": 1082292,
+  "tables": [
+    {
+      "file": "adjusted_associations.csv",
+      "numeric_values_compared": 1768,
+      "max_absolute_error": 0.0,
+      "non_numeric_differences": 0,
+      "schema_match": true,
+      "rows": 104,
+      "columns": 28
+    },
+    {
+      "file": "adjusted_plot_residuals.csv",
+      "numeric_values_compared": 824,
+      "max_absolute_error": 0.0,
+      "non_numeric_differences": 0,
+      "schema_match": true,
+      "rows": 412,
+      "columns": 4
+    },
+    {
+      "file": "age_bin_counts.csv",
+      "numeric_values_compared": 18,
+      "max_absolute_error": 0.0,
+      "non_numeric_differences": 0,
+      "schema_match": true,
+      "rows": 9,
+      "columns": 3
+    },
+    {
+      "file": "bootstrap_draws_5000.csv",
+      "numeric_values_compared": 530000,
+      "max_absolute_error": 0.0,
+      "non_numeric_differences": 0,
+      "schema_match": true,
+      "rows": 5000,
+      "columns": 106
+    },
+    {
+      "file": "cohort_descriptives.csv",
+      "numeric_values_compared": 156,
+      "max_absolute_error": 0.0,
+      "non_numeric_differences": 0,
+      "schema_match": true,
+      "rows": 26,
+      "columns": 8
+    },
+    {
+      "file": "cross_validated_predictions.csv",
+      "numeric_values_compared": 1449,
+      "max_absolute_error": 0.0,
+      "non_numeric_differences": 0,
+      "schema_match": true,
+      "rows": 207,
+      "columns": 9
+    },
+    {
+      "file": "cross_validation_fold_metrics.csv",
+      "numeric_values_compared": 240,
+      "max_absolute_error": 0.0,
+      "non_numeric_differences": 0,
+      "schema_match": true,
+      "rows": 40,
+      "columns": 7
+    },
+    {
+      "file": "descriptive_age_context.csv",
+      "numeric_values_compared": 126,
+      "max_absolute_error": 0.0,
+      "non_numeric_differences": 0,
+      "schema_match": true,
+      "rows": 14,
+      "columns": 11
+    },
+    {
+      "file": "model_complete_case_membership.csv",
+      "numeric_values_compared": 0,
+      "max_absolute_error": 0.0,
+      "non_numeric_differences": 0,
+      "schema_match": true,
+      "rows": 17628,
+      "columns": 2
+    },
+    {
+      "file": "network_fc_group_means.csv",
+      "numeric_values_compared": 98,
+      "max_absolute_error": 0.0,
+      "non_numeric_differences": 0,
+      "schema_match": true,
+      "rows": 98,
+      "columns": 4
+    },
+    {
+      "file": "not_estimable_tests.csv",
+      "numeric_values_compared": 0,
+      "max_absolute_error": 0.0,
+      "non_numeric_differences": 0,
+      "schema_match": true,
+      "rows": 0,
+      "columns": 3
+    },
+    {
+      "file": "permutation_nulls_5000.csv",
+      "numeric_values_compared": 525000,
+      "max_absolute_error": 0.0,
+      "non_numeric_differences": 0,
+      "schema_match": true,
+      "rows": 5000,
+      "columns": 105
+    },
+    {
+      "file": "predictive_benchmarks.csv",
+      "numeric_values_compared": 32,
+      "max_absolute_error": 0.0,
+      "non_numeric_differences": 0,
+      "schema_match": true,
+      "rows": 4,
+      "columns": 11
+    },
+    {
+      "file": "subject_metrics_all.csv",
+      "numeric_values_compared": 22581,
+      "max_absolute_error": 0.0,
+      "non_numeric_differences": 0,
+      "schema_match": true,
+      "rows": 220,
+      "columns": 121
+    }
+  ],
+  "expected_metrics_sha256": "78bffe6b45fc5bed47d1499dfc31218f3a6b11c18c9e644d219c107267e74fbb",
+  "code_sha256": {
+    "download_data.py": "005ef8fa0f39419d3df4e672b24836e123f165ab6fb715713fab98c05033c4ff",
+    "figure_style.py": "ed8ab555fd003248bb57b6ad9e8adf69a24d334232e5f6ce18223c7dcb0e4fe0",
+    "human_analysis.py": "a26802ee7f115e2e59c794850e82e31a86974423319b0233212568f3a3527b59",
+    "make_figures.py": "95cc5c03668cd070622ed2b140049a72d9be52eb5242fe7e16d5482e428884a9",
+    "physiology_features.py": "044e28b87e2eba8cbac373cf57979a0671c9dfa8da3d1c5b2c295481312e4e53",
+    "run_pipeline.py": "3de1e08f32e24197f3af020f28de7050c0d0c4f55a8cbea1cc6d013a3228f496",
+    "statistical_utils.py": "c252d3c46496c774341eef1988d2afdbb7674f955a181952252fdc76f82ffdee",
+    "track1_fly_analysis.py": "c4bdcebc63e2534f7e0cf7635542807a3c47729da8bf67e816a6e59dfa4b825d",
+    "verify_source_mri.py": "f0c7199ba83ace7697bf6a7fddeac58db712609ff0df966fdf4e47fb750657c4"
+  },
+  "log": "reviews/wave2_completion_offline_reproduction.log"
+}

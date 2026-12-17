@@ -1,0 +1,744 @@
+{
+  "dataset": "adult male Drosophila CNS, public Connectome Interpreter matrices",
+  "focal": {
+    "cell_type_counts": {
+      "Delta7": 42,
+      "EPG": 46,
+      "EPGt": 4,
+      "PEG": 18,
+      "PEN_a(PEN1)": 20,
+      "PEN_b(PEN2)": 22,
+      "PFR_a": 28,
+      "PFR_b": 16
+    },
+    "cell_types": [
+      "EPG",
+      "EPGt",
+      "PEG",
+      "PEN_a(PEN1)",
+      "PEN_b(PEN2)",
+      "Delta7",
+      "PFR_a",
+      "PFR_b"
+    ],
+    "density": 0.1848246991104134,
+    "directed_edges_primary": 7064,
+    "directed_pairs_any_synapse": 10968,
+    "directed_three_cycles": 44529,
+    "excluded_autaptic_synapses": 0,
+    "internal_non_autaptic_synapses": 149728,
+    "min_synapses_primary": 5,
+    "neurons": 196,
+    "reciprocal_pairs": 2111,
+    "within_cell_type_synapse_fraction": 0.34990783287027144
+  },
+  "full_release": {
+    "directed_neuron_pairs": 25083972,
+    "neurons": 161429,
+    "synapses": 121933227
+  },
+  "limitations": [
+    "One adult male specimen; no across-animal uncertainty or human vascular homology claim",
+    "Cell-type selection creates an induced subgraph with omitted external partners",
+    "Synapse count is anatomical evidence, not measured signaling strength or dynamics",
+    "No excitatory or inhibitory sign is inferred from counts",
+    "MCMC null graph mixing is finite and reported explicitly"
+  ],
+  "matrix_orientation": "rows are presynaptic sources; columns are postsynaptic targets",
+  "null_graph_diagnostics": {
+    "acceptance_fraction": 0.43404103491069984,
+    "burn_in_accepted_moves": 152951,
+    "burn_in_proposals": 353200,
+    "effective_sample_size_cycles": 819.0546526461555,
+    "effective_sample_size_reciprocity": 1322.9810500109186,
+    "exact_in_and_out_degree_preservation": true,
+    "lag1_autocorrelation_cycles": 0.6957749168982181,
+    "lag1_autocorrelation_reciprocity": 0.5887331310349497,
+    "limitation": "Symmetric conditional graph chain; uniform invariant reference does not prove finite-time convergence; one biological specimen",
+    "n_null_graphs": 5000,
+    "null_is_independent": false,
+    "proposals_between_samples": 1412,
+    "rejected_proposals_count_as_chain_steps": true,
+    "sampling_rule": "Fixed proposal times, including rejected moves; symmetric edge swaps and triangle reversals",
+    "self_loops_allowed": false,
+    "total_accepted_moves": 3217633,
+    "total_attempts": 7413200,
+    "triangle_reversal_proposal_probability": 0.05,
+    "triangle_reversal_proposals": 370346,
+    "triangle_reversals_accepted": 1188
+  },
+  "seed": 42,
+  "source_commit": "a4df3b0d5345d2a34dac813f897d8427f6a6eb45",
+  "status": "computed from the real public male CNS release",
+  "strongest_type_edges": [
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.527698834737142,
+      "source_neurons": 42,
+      "source_type": "Delta7",
+      "synapse_count": 26539,
+      "target_neurons": 42,
+      "target_type": "Delta7"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.3953950064522879,
+      "source_neurons": 46,
+      "source_type": "EPG",
+      "synapse_count": 19896,
+      "target_neurons": 42,
+      "target_type": "Delta7"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.071526693261188,
+      "source_neurons": 20,
+      "source_type": "PEN_a(PEN1)",
+      "synapse_count": 14398,
+      "target_neurons": 46,
+      "target_type": "EPG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.05710263874219811,
+      "source_neurons": 46,
+      "source_type": "EPG",
+      "synapse_count": 11486,
+      "target_neurons": 46,
+      "target_type": "EPG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.048059510148089866,
+      "source_neurons": 22,
+      "source_type": "PEN_b(PEN2)",
+      "synapse_count": 9671,
+      "target_neurons": 46,
+      "target_type": "EPG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.14646788076920944,
+      "source_neurons": 46,
+      "source_type": "EPG",
+      "synapse_count": 6230,
+      "target_neurons": 22,
+      "target_type": "PEN_b(PEN2)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.14782205494967374,
+      "source_neurons": 22,
+      "source_type": "PEN_b(PEN2)",
+      "synapse_count": 6224,
+      "target_neurons": 22,
+      "target_type": "PEN_b(PEN2)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.3026662932501899,
+      "source_neurons": 46,
+      "source_type": "EPG",
+      "synapse_count": 6154,
+      "target_neurons": 18,
+      "target_type": "PEG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.14410873651504516,
+      "source_neurons": 46,
+      "source_type": "EPG",
+      "synapse_count": 6100,
+      "target_neurons": 20,
+      "target_type": "PEN_a(PEN1)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.1431786147030917,
+      "source_neurons": 42,
+      "source_type": "Delta7",
+      "synapse_count": 6061,
+      "target_neurons": 22,
+      "target_type": "PEN_b(PEN2)"
+    }
+  ],
+  "student_eligibility": "Two written tracks plus at least one Advanced track and a real-voice video are still required for award consideration",
+  "tests": [
+    {
+      "inference": "conditional graph null, not biological population inference",
+      "metric": "reciprocal_pairs",
+      "n_null": 5000,
+      "null_95_interval": [
+        1003.0,
+        1082.0
+      ],
+      "null_mean": 1042.3922,
+      "null_sd": 20.270731601793123,
+      "observed": 2111.0,
+      "p_two_sided_empirical": 0.0003999200159968006,
+      "q_bh": 0.0003999200159968006
+    },
+    {
+      "inference": "conditional graph null, not biological population inference",
+      "metric": "directed_three_cycles",
+      "n_null": 5000,
+      "null_95_interval": [
+        30910.95,
+        31560.05
+      ],
+      "null_mean": 31240.1366,
+      "null_sd": 167.39698052909452,
+      "observed": 44529.0,
+      "p_two_sided_empirical": 0.0003999200159968006,
+      "q_bh": 0.0003999200159968006
+    },
+    {
+      "inference": "conditional graph null, not biological population inference",
+      "metric": "within_cell_type_synapse_fraction",
+      "n_null": 5000,
+      "null_95_interval": [
+        0.14204257052789057,
+        0.1705656256678777
+      ],
+      "null_mean": 0.15563636327206667,
+      "null_sd": 0.007347283968327916,
+      "observed": 0.34990783287027144,
+      "p_two_sided_empirical": 0.0003999200159968006,
+      "q_bh": 0.0003999200159968006
+    }
+  ],
+  "threshold_sensitivity": [
+    {
+      "density": 0.2869701726844584,
+      "directed_edges": 10968,
+      "directed_three_cycles": 98753,
+      "min_synapses": 1,
+      "reciprocal_pairs": 3567
+    },
+    {
+      "density": 0.21577708006279434,
+      "directed_edges": 8247,
+      "directed_three_cycles": 57622,
+      "min_synapses": 3,
+      "reciprocal_pairs": 2512
+    },
+    {
+      "density": 0.1848246991104134,
+      "directed_edges": 7064,
+      "directed_three_cycles": 44529,
+      "min_synapses": 5,
+      "reciprocal_pairs": 2111
+    },
+    {
+      "density": 0.13560962846677133,
+      "directed_edges": 5183,
+      "directed_three_cycles": 21681,
+      "min_synapses": 10,
+      "reciprocal_pairs": 1476
+    }
+  ],
+  "type_connectivity": [
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.05710263874219811,
+      "source_neurons": 46,
+      "source_type": "EPG",
+      "synapse_count": 11486,
+      "target_neurons": 46,
+      "target_type": "EPG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.06957541406154633,
+      "source_neurons": 46,
+      "source_type": "EPG",
+      "synapse_count": 201,
+      "target_neurons": 4,
+      "target_type": "EPGt"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.3026662932501899,
+      "source_neurons": 46,
+      "source_type": "EPG",
+      "synapse_count": 6154,
+      "target_neurons": 18,
+      "target_type": "PEG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.14410873651504516,
+      "source_neurons": 46,
+      "source_type": "EPG",
+      "synapse_count": 6100,
+      "target_neurons": 20,
+      "target_type": "PEN_a(PEN1)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.14646788076920944,
+      "source_neurons": 46,
+      "source_type": "EPG",
+      "synapse_count": 6230,
+      "target_neurons": 22,
+      "target_type": "PEN_b(PEN2)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.3953950064522879,
+      "source_neurons": 46,
+      "source_type": "EPG",
+      "synapse_count": 19896,
+      "target_neurons": 42,
+      "target_type": "Delta7"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0020690392702817917,
+      "source_neurons": 46,
+      "source_type": "EPG",
+      "synapse_count": 86,
+      "target_neurons": 28,
+      "target_type": "PFR_a"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.008727041073143482,
+      "source_neurons": 46,
+      "source_type": "EPG",
+      "synapse_count": 220,
+      "target_neurons": 16,
+      "target_type": "PFR_b"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.00020268929960287136,
+      "source_neurons": 4,
+      "source_type": "EPGt",
+      "synapse_count": 41,
+      "target_neurons": 46,
+      "target_type": "EPG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.015485551208257675,
+      "source_neurons": 4,
+      "source_type": "EPGt",
+      "synapse_count": 44,
+      "target_neurons": 4,
+      "target_type": "EPGt"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0182192325592041,
+      "source_neurons": 4,
+      "source_type": "EPGt",
+      "synapse_count": 341,
+      "target_neurons": 18,
+      "target_type": "PEG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0016285588964819909,
+      "source_neurons": 4,
+      "source_type": "EPGt",
+      "synapse_count": 80,
+      "target_neurons": 20,
+      "target_type": "PEN_a(PEN1)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.002909141846678474,
+      "source_neurons": 4,
+      "source_type": "EPGt",
+      "synapse_count": 116,
+      "target_neurons": 22,
+      "target_type": "PEN_b(PEN2)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.011813771157037644,
+      "source_neurons": 4,
+      "source_type": "EPGt",
+      "synapse_count": 594,
+      "target_neurons": 42,
+      "target_type": "Delta7"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0,
+      "source_neurons": 4,
+      "source_type": "EPGt",
+      "synapse_count": 0,
+      "target_neurons": 28,
+      "target_type": "PFR_a"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0001896237808978185,
+      "source_neurons": 4,
+      "source_type": "EPGt",
+      "synapse_count": 5,
+      "target_neurons": 16,
+      "target_type": "PFR_b"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0048920424736064415,
+      "source_neurons": 18,
+      "source_type": "PEG",
+      "synapse_count": 994,
+      "target_neurons": 46,
+      "target_type": "EPG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.01494886726140976,
+      "source_neurons": 18,
+      "source_type": "PEG",
+      "synapse_count": 44,
+      "target_neurons": 4,
+      "target_type": "EPGt"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.02753223975499471,
+      "source_neurons": 18,
+      "source_type": "PEG",
+      "synapse_count": 543,
+      "target_neurons": 18,
+      "target_type": "PEG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.004456804692745208,
+      "source_neurons": 18,
+      "source_type": "PEG",
+      "synapse_count": 186,
+      "target_neurons": 20,
+      "target_type": "PEN_a(PEN1)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.05277863957665183,
+      "source_neurons": 18,
+      "source_type": "PEG",
+      "synapse_count": 2238,
+      "target_neurons": 22,
+      "target_type": "PEN_b(PEN2)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.00011717316339768114,
+      "source_neurons": 18,
+      "source_type": "PEG",
+      "synapse_count": 6,
+      "target_neurons": 42,
+      "target_type": "Delta7"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0005661233195236751,
+      "source_neurons": 18,
+      "source_type": "PEG",
+      "synapse_count": 23,
+      "target_neurons": 28,
+      "target_type": "PFR_a"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0001460065832361579,
+      "source_neurons": 18,
+      "source_type": "PEG",
+      "synapse_count": 3,
+      "target_neurons": 16,
+      "target_type": "PFR_b"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.071526693261188,
+      "source_neurons": 20,
+      "source_type": "PEN_a(PEN1)",
+      "synapse_count": 14398,
+      "target_neurons": 46,
+      "target_type": "EPG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.027528390288352966,
+      "source_neurons": 20,
+      "source_type": "PEN_a(PEN1)",
+      "synapse_count": 82,
+      "target_neurons": 4,
+      "target_type": "EPGt"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.006928915778795878,
+      "source_neurons": 20,
+      "source_type": "PEN_a(PEN1)",
+      "synapse_count": 147,
+      "target_neurons": 18,
+      "target_type": "PEG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.12927429676055907,
+      "source_neurons": 20,
+      "source_type": "PEN_a(PEN1)",
+      "synapse_count": 5446,
+      "target_neurons": 20,
+      "target_type": "PEN_a(PEN1)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.07579392194747925,
+      "source_neurons": 20,
+      "source_type": "PEN_a(PEN1)",
+      "synapse_count": 3179,
+      "target_neurons": 22,
+      "target_type": "PEN_b(PEN2)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0002886462247087842,
+      "source_neurons": 20,
+      "source_type": "PEN_a(PEN1)",
+      "synapse_count": 15,
+      "target_neurons": 42,
+      "target_type": "Delta7"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0,
+      "source_neurons": 20,
+      "source_type": "PEN_a(PEN1)",
+      "synapse_count": 0,
+      "target_neurons": 28,
+      "target_type": "PFR_a"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0,
+      "source_neurons": 20,
+      "source_type": "PEN_a(PEN1)",
+      "synapse_count": 0,
+      "target_neurons": 16,
+      "target_type": "PFR_b"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.048059510148089866,
+      "source_neurons": 22,
+      "source_type": "PEN_b(PEN2)",
+      "synapse_count": 9671,
+      "target_neurons": 46,
+      "target_type": "EPG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.03430262953042984,
+      "source_neurons": 22,
+      "source_type": "PEN_b(PEN2)",
+      "synapse_count": 100,
+      "target_neurons": 4,
+      "target_type": "EPGt"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.015338412589497037,
+      "source_neurons": 22,
+      "source_type": "PEN_b(PEN2)",
+      "synapse_count": 312,
+      "target_neurons": 18,
+      "target_type": "PEG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.07262085676193238,
+      "source_neurons": 22,
+      "source_type": "PEN_b(PEN2)",
+      "synapse_count": 3067,
+      "target_neurons": 20,
+      "target_type": "PEN_a(PEN1)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.14782205494967374,
+      "source_neurons": 22,
+      "source_type": "PEN_b(PEN2)",
+      "synapse_count": 6224,
+      "target_neurons": 22,
+      "target_type": "PEN_b(PEN2)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0002818644667665164,
+      "source_neurons": 22,
+      "source_type": "PEN_b(PEN2)",
+      "synapse_count": 14,
+      "target_neurons": 42,
+      "target_type": "Delta7"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.004888129021440234,
+      "source_neurons": 22,
+      "source_type": "PEN_b(PEN2)",
+      "synapse_count": 195,
+      "target_neurons": 28,
+      "target_type": "PFR_a"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0046889265067875385,
+      "source_neurons": 22,
+      "source_type": "PEN_b(PEN2)",
+      "synapse_count": 119,
+      "target_neurons": 16,
+      "target_type": "PFR_b"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.021466998950294826,
+      "source_neurons": 42,
+      "source_type": "Delta7",
+      "synapse_count": 4294,
+      "target_neurons": 46,
+      "target_type": "EPG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.36787497997283936,
+      "source_neurons": 42,
+      "source_type": "Delta7",
+      "synapse_count": 1067,
+      "target_neurons": 4,
+      "target_type": "EPGt"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.1936567227045695,
+      "source_neurons": 42,
+      "source_type": "Delta7",
+      "synapse_count": 3926,
+      "target_neurons": 18,
+      "target_type": "PEG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.027833420038223266,
+      "source_neurons": 42,
+      "source_type": "Delta7",
+      "synapse_count": 1178,
+      "target_neurons": 20,
+      "target_type": "PEN_a(PEN1)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.1431786147030917,
+      "source_neurons": 42,
+      "source_type": "Delta7",
+      "synapse_count": 6061,
+      "target_neurons": 22,
+      "target_type": "PEN_b(PEN2)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.527698834737142,
+      "source_neurons": 42,
+      "source_type": "Delta7",
+      "synapse_count": 26539,
+      "target_neurons": 42,
+      "target_type": "Delta7"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.026958029185022627,
+      "source_neurons": 42,
+      "source_type": "Delta7",
+      "synapse_count": 1109,
+      "target_neurons": 28,
+      "target_type": "PFR_a"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.05694824457168579,
+      "source_neurons": 42,
+      "source_type": "Delta7",
+      "synapse_count": 1429,
+      "target_neurons": 16,
+      "target_type": "PFR_b"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0005026190825130628,
+      "source_neurons": 28,
+      "source_type": "PFR_a",
+      "synapse_count": 98,
+      "target_neurons": 46,
+      "target_type": "EPG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0010900688357651234,
+      "source_neurons": 28,
+      "source_type": "PFR_a",
+      "synapse_count": 3,
+      "target_neurons": 4,
+      "target_type": "EPGt"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0026854698856671653,
+      "source_neurons": 28,
+      "source_type": "PFR_a",
+      "synapse_count": 55,
+      "target_neurons": 18,
+      "target_type": "PEG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 4.331562086008489e-05,
+      "source_neurons": 28,
+      "source_type": "PFR_a",
+      "synapse_count": 2,
+      "target_neurons": 20,
+      "target_type": "PEN_a(PEN1)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 2.9306604780934073e-05,
+      "source_neurons": 28,
+      "source_type": "PFR_a",
+      "synapse_count": 1,
+      "target_neurons": 22,
+      "target_type": "PEN_b(PEN2)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.00016253264177413214,
+      "source_neurons": 28,
+      "source_type": "PFR_a",
+      "synapse_count": 8,
+      "target_neurons": 42,
+      "target_type": "Delta7"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.009353204497269221,
+      "source_neurons": 28,
+      "source_type": "PFR_a",
+      "synapse_count": 387,
+      "target_neurons": 28,
+      "target_type": "PFR_a"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.023166153579950333,
+      "source_neurons": 28,
+      "source_type": "PFR_a",
+      "synapse_count": 579,
+      "target_neurons": 16,
+      "target_type": "PFR_b"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.00018043445585214573,
+      "source_neurons": 16,
+      "source_type": "PFR_b",
+      "synapse_count": 37,
+      "target_neurons": 46,
+      "target_type": "EPG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0006932434043847024,
+      "source_neurons": 16,
+      "source_type": "PFR_b",
+      "synapse_count": 2,
+      "target_neurons": 4,
+      "target_type": "EPGt"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0005780842362178697,
+      "source_neurons": 16,
+      "source_type": "PFR_b",
+      "synapse_count": 11,
+      "target_neurons": 18,
+      "target_type": "PEG"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 5.8754405472427607e-05,
+      "source_neurons": 16,
+      "source_type": "PFR_b",
+      "synapse_count": 2,
+      "target_neurons": 20,
+      "target_type": "PEN_a(PEN1)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.0001276926433836872,
+      "source_neurons": 16,
+      "source_type": "PFR_b",
+      "synapse_count": 5,
+      "target_neurons": 22,
+      "target_type": "PEN_b(PEN2)"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.008207622738111587,
+      "source_neurons": 16,
+      "source_type": "PFR_b",
+      "synapse_count": 414,
+      "target_neurons": 42,
+      "target_type": "Delta7"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.05307627575738089,
+      "source_neurons": 16,
+      "source_type": "PFR_b",
+      "synapse_count": 2199,
+      "target_neurons": 28,
+      "target_type": "PFR_a"
+    },
+    {
+      "mean_fraction_of_whole_connectome_target_input": 0.06896168738603592,
+      "source_neurons": 16,
+      "source_type": "PFR_b",
+      "synapse_count": 1722,
+      "target_neurons": 16,
+      "target_type": "PFR_b"
+    }
+  ]
+}
