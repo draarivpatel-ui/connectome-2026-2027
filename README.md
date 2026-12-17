@@ -69,7 +69,3 @@ Expected outputs are archived in `expected_results/track1_metrics.json`, with fi
 - `expected_results/`: Archived JSON metrics for exact verification (`spine_a_metrics.json`, `track1_metrics.json`).
 - `figures/`: Publication-ready figures for Track 1 (`track1_fig1.png`, `track1_fig2.png`) and Track 2 (`fig1` to `fig5`).
 - `references/`: Verified bibliography with DOIs (`verified_references.md`).
-
-## Declaration of Generative AI and AI-Assisted Technologies
-
-During the preparation of this repository and its accompanying manuscripts, generative AI coding and writing assistants (OpenAI GPT and Google Gemini models) were used to help explore the public LEMON and *Drosophila* male CNS datasets, debug Python analysis and plotting scripts, and refine documentation clarity. All quantitative results were produced directly by the scripts in `src/` from the cited public datasets, and the author reviewed, verified, and takes full responsibility for all code and interpretations.
